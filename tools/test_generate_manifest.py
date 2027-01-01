@@ -43,10 +43,13 @@ class ReleaseVerificationTests(unittest.TestCase):
                     data = {'minecraftVersion': '1.21.1'}
                     if declared:
                         data['clientJar'] = jar.name
+                        data['preserveWorldSettingsOnShare'] = True
                     descriptor.write_text(json.dumps(data), encoding='utf-8')
                     with patch('waypoint_source_policy.verify'):
                         generate(pack, dist, 'qa')
                     manifest = json.loads((dist / 'pack-manifest.json').read_bytes())
+                    self.assertEqual(manifest['schemaVersion'], 2 if declared else 1)
+                    self.assertEqual('requiredLauncherFeatures' in manifest, declared)
                     expected = {descriptor.name, jar.name} if declared else {descriptor.name}
                     self.assertEqual(expected, {row['path'] for row in manifest['files']})
                     self.assertEqual(expected, {p for row in manifest['assets'] for p in row['covers']})

@@ -279,7 +279,7 @@ def generate(pack: Path, out: Path, revision: str) -> None:
             fail(f"staged asset missing or size mismatch: {asset['name']}")
 
     manifest = {
-        "schemaVersion": 1,
+        "schemaVersion": 2 if portable.get("preserveWorldSettingsOnShare") else 1,
         # This pack, and not the one this script was copied from: the same short name the publish workflow uses
         "packId": "ATM10",
         "revision": revision,
