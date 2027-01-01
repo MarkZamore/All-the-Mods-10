@@ -288,6 +288,15 @@ def prepare(pack,manual_document,ownership,author_cache,*,fresh_author_root=None
             (author_cache or {}).get('englishFingerprintsAtCapture',{})}
     # The authoritative source cache, not managed game output, drives every retry.
     merged=merge(english,russian,records,fresh_author=True)
+    # FTB interprets Cyrillic letters after & as invalid style codes.
+    # Keep the author cache intact and stop projecting a fix as soon as upstream changes.
+    FORMAT_REPAIRS = {
+        'quest.3AF7446592D19FA6.title': ('&еКристалл регалия', '&eКристалл регалия&r'),
+        'quest.6AC85C203E7C3482.quest_desc': (['Вы получили по одному предмету из каждого мода &b&лMacaw\'s Mods&r. Думаю, вы это заслужили. \\n\\nИ под "этим" я подразумеваю вашего собственного &bMacaw&r!'], ['Вы получили по одному предмету из каждого мода &b&lMacaw\'s Mods&r. Думаю, вы это заслужили. \\n\\nИ под "этим" я подразумеваю вашего собственного &bMacaw&r!']),
+    }
+    for key,(original,corrected) in FORMAT_REPAIRS.items():
+        if merged['effectiveRussian'].get(key)==original:
+            merged['effectiveRussian'][key]=corrected
     flat_bytes=dump_table(merged['effectiveRussian'])
     planned={FLAT:flat_bytes,**copies}
     # These are explicit SOURCE input paths captured above, not unknown runtime configs.

@@ -5,6 +5,37 @@ KubeJSTweaks.beforeRecipes(event => {
 
   event.dumpErroringRecipes()
 
+  // The Divinus Orb of Vitae is tier 5, the highest tier in Neo Vitae.
+  event.getEntry("neovitae:alchemytable/deus_sanguinis_tome").forEach(entry => {
+    let recipe = entry.json()
+    let minimumTier = recipe.get("upgradeLevel")
+    if (minimumTier != null && minimumTier.getAsInt() == 6) {
+      recipe["addProperty(java.lang.String,java.lang.Number)"]("upgradeLevel", 5)
+    }
+  })
+
+  // MA's rubber seed material uses the singular tag instead of c:rubbers.
+  event.getEntry(["mysticalagriculture:seed/infusion/rubber", "mysticalagriculture:seed/crafting/rubber"])
+    .forEach(entry => {
+      let recipe = entry.json()
+      recipe.get("neoforge:conditions").forEach(condition => {
+        let value = condition.get("value")
+        if (value != null && value.get("tag") != null && value.get("tag").asString == "c:rubber") {
+          value["addProperty(java.lang.String,java.lang.String)"]("tag", "c:rubbers")
+        }
+      })
+      let ingredients = recipe.get("ingredients")
+      if (ingredients != null) {
+        for (let i = 0; i < ingredients.size(); i++) {
+          if (ingredients.get(i).get("component").asString == "material") {
+            ingredients.set(i, {"tag": "c:rubbers"})
+          }
+        }
+      } else {
+        recipe.get("key").add("M", {"tag": "c:rubbers"})
+      }
+    })
+
   // Upgrade from forge to neoforge conditions
   event.fixCondition([
     "irons_spellbooks:patchouli_book",

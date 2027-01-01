@@ -6,19 +6,20 @@
       "minecraftVersion": "1.21.1",
       "loader": {
         "type": "neoforge",
-        "version": "21.1.265"
+        "version": "21.1.268"
       },
       "modules": {
         "journeymap": {
-          "fileName": "journeymap-neoforge-1.21.1-6.0.9.jar",
-          "sizeBytes": 4320499,
-          "sha256": "9bd7734542233d5281750572f17a9258449e826650c081e9a67dc426262c2fde",
-          "gitBlobSha1": "160e56c1169389c97285b1d356a07e25d16f9c96"
+          "fileName": "journeymap-neoforge-1.21.1-6.0.11.jar",
+          "sizeBytes": 4343288,
+          "sha256": "4dcafef3a117c7d6a2580e4f9e774241b6a6ba83ec814b1aac3a52130b669eb2",
+          "gitBlobSha1": "ad8a50ad40b9f899edbede2544c5555d9e348b00"
         },
         "kubejs": {
           "fileName": "kubejs-neoforge-2101.7.2-build.381.jar",
           "sizeBytes": 2295092,
-          "sha256": "e4539156a6e93badf140d050306d2b4d7975037541b3c51f746cf78bf6fe14a2"
+          "sha256": "e4539156a6e93badf140d050306d2b4d7975037541b3c51f746cf78bf6fe14a2",
+          "gitBlobSha1": "c792a74d177fde39d8e8ffefb0ed2ac069431eab"
         },
         "rhino": {
           "fileName": "rhino-2101.2.8-build.91.jar",
@@ -27,7 +28,7 @@
           "gitBlobSha1": "0228a607638be57212bb92a77a7ddaa3153049cc"
         },
         "minecraft-client": {
-          "fileName": "neoforge-21.1.265-client.jar",
+          "fileName": "neoforge-21.1.268-client.jar",
           "sizeBytes": 5698522,
           "sha256": "374997701b28d3c9374d5dd5fa8bdd96e4143a6786ccba660246b4451a0be23d",
           "gitBlobSha1": "6b0c5fc5502dd51e6cdddb1c6609815b06deb8ea"
@@ -39,10 +40,10 @@
           "gitBlobSha1": "bc4c16f4d156c49b8bd381c3d74456d13c13d5aa"
         },
         "neoforge-universal": {
-          "fileName": "neoforge-21.1.265-universal.jar",
-          "sizeBytes": 3559126,
-          "sha256": "c12cf1a6cb0aa7792b13174b06088a4f54d8bcc92f6a32fcb03310b456936847",
-          "gitBlobSha1": "44ace2db856b34fae99a2d7d3c4d5cc84f3ef889"
+          "fileName": "neoforge-21.1.268-universal.jar",
+          "sizeBytes": 3565563,
+          "sha256": "e6fcccbf378ebe0c8a400292f92f5308429ec18b620a024e5eb3a8801f5e43d5",
+          "gitBlobSha1": "d017b91abd43315df344dc2fc9784e998323edc3"
         },
         "bus": {
           "fileName": "bus-8.0.5.jar",
@@ -55,7 +56,7 @@
         {
           "owner": "journeymap",
           "class": "journeymap/client/io/FileHandler",
-          "sha256": "0eff2847b256067c7b302ffbb04bdd8a9322eb98e9c9d28955f112ba55a0beb0",
+          "sha256": "be8f4681cbd6395156775d34be44829d5289c727485b025d64ecd5d2c60addb5",
           "members": [
             {
               "kind": "methods",
@@ -69,7 +70,7 @@
         {
           "owner": "journeymap",
           "class": "journeymap/client/JourneymapClient",
-          "sha256": "921c0a85ef2443f48132c0102f2ff6cf751d4d17d02f2522919d3af898e4f4dc",
+          "sha256": "1fa79003ec3e386ad1935dcad49bfb9606db173d383479a739a565d4e89db59e",
           "members": [
             {
               "kind": "methods",
@@ -272,7 +273,7 @@
         {
           "owner": "journeymap",
           "class": "journeymap/client/io/FileHandler",
-          "sha256": "0eff2847b256067c7b302ffbb04bdd8a9322eb98e9c9d28955f112ba55a0beb0",
+          "sha256": "be8f4681cbd6395156775d34be44829d5289c727485b025d64ecd5d2c60addb5",
           "status": "REVIEWED_BYTECODE_SEPARATELY"
         }
       ],
@@ -589,5 +590,6 @@
     }
   ],
   "fullMinecraftOrVisualAcceptanceClaimed": false,
-  "update85Review": "All four waypoint KubeJS API classes compared byte-for-byte against previous proof; other module pins unchanged. No new runtime result is implied."
+  "update85Review": "All four waypoint KubeJS API classes compared byte-for-byte against previous proof; other module pins unchanged. No new runtime result is implied.",
+  "update88Review": "javap -public -s on all 13 API entries, matching field/method descriptors and static modifiers. DeathPointHandler byte-for-byte unchanged. javap -p -c FileHandler.getJMWorldDirForWorldId checks the loaded level, separates MP/SP, uses getWorldSaveFolderName and a legacy fallback in SP. No runtime claim."
 }

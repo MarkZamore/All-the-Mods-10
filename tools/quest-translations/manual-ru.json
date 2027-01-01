@@ -928,14 +928,14 @@
       "reason": "Название сверено с авторским ru_ru exact Eternal Starlight 0.9.1; исходный цвет сохранён."
     },
     "quest.02B5E57E9E803F78.quest_desc": {
-      "englishFingerprint": "b4e70cc474218c3197e9ddbb4ea98c91731dc442009f0086776f0defba54b78a",
+      "englishFingerprint": "abd8b54b0d329c4f81b75affb887ea031472dc312ef67419264dfdea8bccb2b5",
       "text": [
         "Разумная броня облегает тело и учится. Она получает уровни, как инструменты.",
         "",
         "Необязательная ветка снаряжения, дополняющая набор разумного оружия."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.02B5E57E9E803F78.quest_subtitle": {
       "englishFingerprint": "e5b2797087eec7954e8d29b558b4e882339d3f4234bd721957b21577348d6b6c",
@@ -964,13 +964,13 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.02DF776F9A4C9CB1.quest_desc": {
-      "englishFingerprint": "d3e8d72fc478017867b7e13c914ca9a000771714b236ac25154accc9d9a7b5f5",
+      "englishFingerprint": "384fe18e4a32ef6e288af6b66e892eae10d6e01a656a7a2510c07f575ca0c5a2",
       "text": [
         "В глубинных коридорах бродит &6Daemonium Pestis&r — разносчик чумы, один из десяти видов этого царства.",
         "Убейте одного, чтобы внести его в реестр. В более глубоких комнатах встречаются более редкие виды."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.02DF776F9A4C9CB1.quest_subtitle": {
       "englishFingerprint": "dbb101015aad63e4a8666546a4f04bbf9d129be218e7e272734ba4cefd3ee0fc",
@@ -1567,14 +1567,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.07C69759A6163F2D.quest_desc": {
-      "englishFingerprint": "b3a0cb884486b046d59f4e78ab4a89a1aeae649202112a2eba35608a2178b753",
+      "englishFingerprint": "73fb86b16182ff61cc127c19e7f03629ea64ed7a8afe38a198d623b0c89951fb",
       "text": [
         "Ритуальные камни стихий — воздуха, земли, огня и Deus — располагаются вокруг &6главного ритуального камня&r. Схема определяет эффект.",
         "",
         "Создайте главный камень и запас камней каждой стихии."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.07C69759A6163F2D.quest_subtitle": {
       "englishFingerprint": "965559426f295f51312563f6efcafb68effeec5014009cb4a3a948bc17aaecda",
@@ -1797,14 +1797,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.09DEA44456CD5010.quest_desc": {
-      "englishFingerprint": "aa2872ad31d5eb0ab3687fa88795b42fa8628c476705753765ed3ee350323971",
+      "englishFingerprint": "c629b1b815fc2d92d6ff0f8faa9650bf01f086174158d331617cb8307305e064",
       "text": [
         "Ритуал II уровня &6Прорыв границы демонического царства&r прорезает завесу и оставляет &lстолб инверсии&r. Коснитесь его, чтобы перейти.",
         "",
         "Это дверь в &6Преддверие&r, учебный уголок демонического царства."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.09DEA44456CD5010.quest_subtitle": {
       "englishFingerprint": "1531b5a3293046ae768d529697bf9152488f6a0c59377edbb1a3673aa56905b6",
@@ -1870,14 +1870,14 @@
       "untranslatedAuthorFingerprint": "32488417d14aa25f55ca6a328fe9f3bbc394137463776d7eaf90b8937ab560f2"
     },
     "quest.0ACA535425EA6A81.quest_desc": {
-      "englishFingerprint": "a6af6905e9defda196d38415a69e03ca13d767640ec0621e6f0004a090c1ece6",
+      "englishFingerprint": "2ac75883bdd755ef73ca039b09a67d5dccf16a1c841e35c4c486f27789fb24a4",
       "text": [
         "Для запуска каждого ритуала нужен &6кристалл активации&r: слабый — для простых обрядов, пробуждённый и божественный — для могущественных ритуалов с камнями Deus.",
         "",
         "Слабый кристалл доступен рано и стоит дёшево. Более сильные связаны с освоением царства. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.0ACA535425EA6A81.quest_subtitle": {
       "englishFingerprint": "bf9452a1d26b75bb21d49b20121267c31eaba8c397c6d7569742126969724ce3",
@@ -1982,14 +1982,14 @@
       "reason": "Переведено вручную; сохранены смысл, структура, числа, цвета и функциональные макросы. Имена предметов и существ сверены с native RU соответствующих модов, где доступны."
     },
     "quest.0BA0AA8A6F07D383.quest_desc": {
-      "englishFingerprint": "1b892a7686ebdf82f804fff16b52b93d8599b4021414d2010f90c9eba4417aac",
+      "englishFingerprint": "91ef4054b31c7e3b1a94f97e69ecaac4085bd894a13cc150e6ba2f26a249c1c8",
       "text": [
         "Создайте &6магический инструмент писца&r на Tabula Vitae или алтаре. Он рисует круги, из которых складываются алхимические схемы.",
         "",
         "Ударьте им по земле и посмотрите, как загорятся линии."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.0BA0AA8A6F07D383.quest_subtitle": {
       "englishFingerprint": "c4d07a32206cd06e648bbd24f0b833263e9f09e897cb1277167fb4be4c7a43d2",
@@ -2277,14 +2277,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.0E3971A4FB822ED0.quest_desc": {
-      "englishFingerprint": "80bf3946dc944fb430901f4591f4c64b298129f9e76aa8a32ea06bdd9b7c4b4f",
+      "englishFingerprint": "110e80daa8c9f4483b92d0bc08da795c762c33c4c56d5f9a647c4f8c82e1177e",
       "text": [
         "Алтарь возведён, сферы привязаны, аура гудит, царство покорено: у вас есть все инструменты витэмантии.",
         "",
         "Глава заканчивается здесь. Мод — нет: сеть, ритуалы и подземелье по-прежнему приносят пользу."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.0E3971A4FB822ED0.quest_subtitle": {
       "englishFingerprint": "0462bc5db95535d5eaa11df28ef9632ecb199c89d531e6e661789ba345085a9c",
@@ -2604,14 +2604,14 @@
       "untranslatedAuthorFingerprint": "6ed0fc3240643928bef9920a7156c0996c7ef5c3be6a701eb18c259a06def1b3"
     },
     "quest.11721D2D8F03C20F.quest_desc": {
-      "englishFingerprint": "a4e4647ba86cb269c80be113a8835cde381d8aed7b27927f43f80d1c854b2060",
+      "englishFingerprint": "8b7fa4b5deaf6d1a01d8110de8af6f2a80419ac494fda4b53741afd7b8c86c84",
       "text": [
         "&6Крошечный самоцвет Spiritus&r вмещает 64 Spiritus и поглощает свободные частицы, выпавшие поблизости.",
         "",
         "Следующие ступени (малый — 256, обычный — 1.024, большой — 4.096, великий — 16.384) создаются улучшением предыдущего самоцвета."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.11721D2D8F03C20F.quest_subtitle": {
       "englishFingerprint": "46e1d05dd091b39adaf281f66b5ed8b826453e4c0fe6145ec339de5bdfd2fdd7",
@@ -2673,14 +2673,14 @@
       "untranslatedAuthorFingerprint": "25b0ff0a6d58080c95d300a0d370116844e13ed34149a20f18ad2a41626d483c"
     },
     "quest.11F6669733F1420B.quest_desc": {
-      "englishFingerprint": "384a792f69e05a49906fb34a966730d6a766547cb04adb2e87ac397f8a53e318",
+      "englishFingerprint": "4017c310cbb0b1b905322368304fd4332be11b15259b311c84a47b1182c8f41f",
       "text": [
         "&6Сфера мага&r вмещает &l1,000,000 EV&r в Anima — семизначный запас.",
         "",
         "Именно на такой объём рассчитана стоимость ритуалов."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. EV и Anima сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.11F6669733F1420B.quest_subtitle": {
       "englishFingerprint": "58789bc91a867ee093e88e5c9f600fcf3e0eca90932d926ee0029b008b52e88e",
@@ -3157,14 +3157,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.16F8403D1836717A.quest_desc": {
-      "englishFingerprint": "3d0804b250ac3da324da3b6e12cf6ba3bcaeddbadbe29335c0ea48a7ad84b083",
+      "englishFingerprint": "4dcc3442dc7065b721861388ef50397bba415416f365e5c9d11a3abf5a923b1e",
       "text": [
         "Возьмите любую сферу во &lвторую руку&r и нажмите кнопку использования: перед вами появится кристальный щит, поглощающий дальние атаки — стрелы, трезубцы и огненные шары.",
         "",
         "Он расходует 50 EV в секунду и защищает только от дальних угроз. Удары в ближнем бою проходят насквозь. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.16F8403D1836717A.quest_subtitle": {
       "englishFingerprint": "1e178e6c9f9f8c5f319f47f521495220c64324b431865acd6c117400193a1641",
@@ -3374,14 +3374,14 @@
       "reason": "Gate в служебном заголовке означает условие перехода."
     },
     "quest.18CD5EBD9682E855.quest_desc": {
-      "englishFingerprint": "52b558ddce5c1f6123cae649b72d99605c04987e0c5430446ae9d6671788bdea",
+      "englishFingerprint": "0f0243ba97a0bde3fbbb8c37018fc7c8208980da915652eca4cbdd8145375ae9",
       "text": [
         "Руны IV уровня серьёзно меняют показатели: скорость IV, вместимость IV, множители жертвоприношений.",
         "",
         "Вместе с отдачей растёт и цена входа."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.18CD5EBD9682E855.quest_subtitle": {
       "englishFingerprint": "ff76c8856489852bb2e86b9fae865ddfe66becaa8b997f9f60846b6859efc65b",
@@ -3477,14 +3477,14 @@
       "reason": "Переведено вручную; смысл, количества, единицы, тип и порядок абзацев и форматирование сохранены."
     },
     "quest.19891A8F26FBAB0A.quest_desc": {
-      "englishFingerprint": "f703ae87749863221046545f3b872d25295e944509c206784faf7d5459273fd1",
+      "englishFingerprint": "972039591404a7ef0030c615f5a2e4b2a5175f1742626b314ab9228bc66c7417",
       "text": [
         "&6Печать прорицания&r раскрывает все данные об алтаре и Anima: уровень заполнения, текущую работу и недостающие ресурсы.",
         "",
         "Носите её с собой, пока осваиваете систему."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.19891A8F26FBAB0A.quest_subtitle": {
       "englishFingerprint": "ffb5dadc2f0cd4513bd8ddd7b14ef399b007127e53a02a816d161eb4ad100d5a",
@@ -3672,14 +3672,14 @@
       "reason": "Ручной перевод текущего EN; сохранены механика, структура и форматирование."
     },
     "quest.1B6642BBDAEB2BD5.quest_desc": {
-      "englishFingerprint": "feb091d54d53e7a706a1d9b2a602bdd97d38fb5d353b0337e60babdcc452e27b",
+      "englishFingerprint": "2ed6f627f94e03a4d7bf6b1f10bf8d961b30c43bf2b746db8529e8b586393154",
       "text": [
         "&6Сфера волшебника&r повышает предел до &l150,000 EV&r. Дальше ритуалы и работа атанора быстро станут дорогими.",
         "",
         "Продолжайте сбор: старые сферы по-прежнему исправно наполняются."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.1B6642BBDAEB2BD5.quest_subtitle": {
       "englishFingerprint": "0055e84a192665039f989e5f192dcdaced17f792f416c2436646a313128d577c",
@@ -3759,14 +3759,14 @@
       "reason": "Переведено вручную; структура, количества, единицы, клавиши, цвета и функциональные макросы сохранены. Термины AE согласованы с native RU там, где перевод доступен."
     },
     "quest.1BBABB2106D321A4.quest_desc": {
-      "englishFingerprint": "106108e3b8eab0204cdc7423e85999d7ac7206c99ba79c2f210cc016a14c65d9",
+      "englishFingerprint": "de24e701f021b962be7f7f54976fe495483cc1d864f63597d7f370fedba07851",
       "text": [
         "Поставьте сферу в &6узел наполнения сферы&r рядом с алтарём, и сеть будет непрерывно пополнять Anima.",
         "",
         "Необязательный способ питать ритуалы без ручной работы."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Название Anima сохранено."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.1BBABB2106D321A4.quest_subtitle": {
       "englishFingerprint": "c32b35dac49440ac620734c5856e4db46af7effd4a1bd152de311f19f3bfbc9e",
@@ -3820,14 +3820,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.1C43D98AB4E51F15.quest_desc": {
-      "englishFingerprint": "ce7e93b24017b0fd0562c6541eae63227c1788fa6378ce73b0fe73b7dfeb0b8e",
+      "englishFingerprint": "3a07a24ef3d22fcd1231da5b0cf83df684faf0f49a74043311ca4e25c9d8f4de",
       "text": [
         "&6Алтарь благовоний&r стоит в саду из блоков умиротворения. Он дарует &6благословенное жертвоприношение&r — большой бонус к подношениям собственной крови.",
         "",
         "Уложите вокруг него кольца дорожек и блоки умиротворения; расчёты есть на сайте планировщика сада."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.1C43D98AB4E51F15.quest_subtitle": {
       "englishFingerprint": "619cff1e4d17ed640766d6a5afc753b12af05e3a7183dcbc945a8a80482b748d",
@@ -3862,14 +3862,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.1CBBEFE4A84ABA45.quest_desc": {
-      "englishFingerprint": "e9b82a8c08bcc221a6ecc98deff7aecf6997ca8613e2220c235feae6fecf10e4",
+      "englishFingerprint": "a7bcb899a98ea5ff2e3d1756fe3abcd605fd1e47b32e7480e174a71700895365",
       "text": [
         "&6Проводник Spiritus&r проверяет пространство на 16 блоков по четырём сторонам света и перекачивает ауру туда, где её меньше, выравнивая уровень и никогда не опустошая источник полностью.",
         "",
         "Проложите цепочку проводников от насыщенного чанка к месту работы. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.1CBBEFE4A84ABA45.quest_subtitle": {
       "englishFingerprint": "910d7f1ed0e3fceca5d7926677d2704378b291421b1530a8abfdeb31e9b67421",
@@ -4126,14 +4126,14 @@
       "reason": "Gate в служебном заголовке означает условие перехода."
     },
     "quest.1F7ACF813D8804A6.quest_desc": {
-      "englishFingerprint": "5d161f03f45ebc46cbe356d57d6dc4bac4bf52576332a9bfc8d12f08dd4eb952",
+      "englishFingerprint": "9b6a09c7067d4dafe175dbe54f1f8aa09a16b3d59bb139a786754a2bc3084cf1",
       "text": [
         "В &6алхимический круг&r бросают два подношения. Одни сочетания создают предметы, другие вызывают эффекты прямо на месте.",
         "",
         "Первая печать, &6печать прорицания&r, создаётся именно по рецепту круга."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.1F7ACF813D8804A6.quest_subtitle": {
       "englishFingerprint": "f2e4c8812c221d259143b2406358553d9cf5b7a70e56c03d821be06db5880055",
@@ -4469,14 +4469,14 @@
       "untranslatedAuthorFingerprint": "8cbcec10fdba571ffb95c61d9b1456675af92ebbbca4f340e8ff240b01f788cf"
     },
     "quest.22CB17C102BB6773.quest_desc": {
-      "englishFingerprint": "336e0679446cd95eac6256231bc03eb8b570bda77866b211663658b2679a5d75",
+      "englishFingerprint": "1f8c70e867324993cbaa8c0ac1ea5216a2850153c1f57d0ed858022e64cdb4b0",
       "text": [
-        "Дома переработайте плоды тау в насыщенный тау и масло тау: они питают сад благовоний.",
+        "Дома можно переработать слабый тау в сильный и отжать масло тау для сада благовоний.",
         "",
         "Масло также служит реагентом для улучшенных флаконов."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.22CB17C102BB6773.quest_subtitle": {
       "englishFingerprint": "9f336afff8c508bbc8de09cce582a627482eeedd3375a4bd25ca1499c0ec2885",
@@ -4503,14 +4503,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.22D7D3FBACEBE7FB.quest_desc": {
-      "englishFingerprint": "27b1c6cc194ca50573994cded0500bb47653629c55803ced1259edb74bacad70",
+      "englishFingerprint": "8320321818c62b591faad90ed5cacad82058f9e08016ede9ac11c4939ffdca52",
       "text": [
         "Печати &6некромантии&r поднимают кадавров, скелетов и зимогоров, которые сражаются за вас, пока вы их не распустите.",
         "",
         "Пока они существуют, расходуется Anima. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.22D7D3FBACEBE7FB.quest_subtitle": {
       "englishFingerprint": "1344cde2090e0917786c543e488acfad2eb16d7b978566488769a53ea21d8ca3",
@@ -4540,14 +4540,14 @@
       "untranslatedAuthorFingerprint": "739aff53a396290e2f21f6e464502658efdfe26ab12409dc310e3da4b0be9646"
     },
     "quest.2355A35C8F4C6A30.quest_desc": {
-      "englishFingerprint": "0abf747ae0122aac3991fe3360c666396104adf5f0361007ec8101fc121e093c",
+      "englishFingerprint": "dd66721dc627e389c59a4c94d2d3e5c9938068cdd40763939c2b4784f93b4496",
       "text": [
         "Третье кольцо открывает более высокие уровни рун и связанные с ними рецепты.",
         "",
         "С этого момента алтарь становится настоящим производственным цехом."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.2355A35C8F4C6A30.quest_subtitle": {
       "englishFingerprint": "8a54961b380a8b9fb0e86c95655337dcb264904f14d007f4abd1c0506efeae49",
@@ -4639,14 +4639,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.24C0619EB4A13CA3.quest_desc": {
-      "englishFingerprint": "794db07f93f16d76b05effe78d7d8f8f3409988d41c00ecc0f3639e0228be1e5",
+      "englishFingerprint": "cc4fe68b39228e648168f6116ba5542fdd9fab591e29f42d2eb52050af630093",
       "text": [
         "&6Узлы маршрутизации&r отмечают входы и выходы, каналы проводят поток, а &6главный узел маршрутизации&r управляет передачами.",
         "",
         "Начните с малого: один поставщик и один потребитель. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.24C0619EB4A13CA3.quest_subtitle": {
       "englishFingerprint": "910d7f1ed0e3fceca5d7926677d2704378b291421b1530a8abfdeb31e9b67421",
@@ -4979,14 +4979,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.2774F4E92DC99642.quest_desc": {
-      "englishFingerprint": "f51bbf6091c48ba5fd5b53c9d388c5eae3421e8c3d231f734ec277b3db82e630",
+      "englishFingerprint": "3df57a9fcc71f353b097e6a94a1d242934015af88d69518f9a36d2f29f5a1e33",
       "text": [
         "Благословенное жертвоприношение значительно усиливает каждое подношение правой кнопкой мыши, а затем вызывает &lистощение души&r — временный эффект, ослабляющий следующие подношения.",
         "",
         "Действуйте по циклу: благословение, подношение, отдых. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.2774F4E92DC99642.quest_subtitle": {
       "englishFingerprint": "619cff1e4d17ed640766d6a5afc753b12af05e3a7183dcbc945a8a80482b748d",
@@ -5213,14 +5213,14 @@
       "untranslatedAuthorFingerprint": "eb23b1217b98dcbf879b591118e4d3e1790f5d5159e9e51b973da30779c439e0"
     },
     "quest.298458E916F65407.quest_desc": {
-      "englishFingerprint": "69a8ac533df74ec5ba7c4c127c0da2043d74c63a1899f5fca921149d8f29e03f",
+      "englishFingerprint": "9b636f89c8a7859aad27d9d719ca0a6124323dc8bbb556fc285d7683609366f5",
       "text": [
         "Аура &lпривязана к чанкам&r: сожжённый Spiritus наполняет только свой чанк, максимум до 100 на аспект.",
         "",
         "Почти все машины среднего этапа расходуют местную ауру, а не содержимое вашего рюкзака."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Название Spiritus и предел100 на аспект сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.298458E916F65407.quest_subtitle": {
       "englishFingerprint": "3a353791c82fa66dedbf604cd68898c5b9f55249e2d97c243c005fe52ef1d7e1",
@@ -5268,13 +5268,13 @@
       "untranslatedAuthorFingerprint": "d488ecc014697324a2fa99cc13b0550ba33e4926063572de945a629827956b63"
     },
     "quest.29953F9E8F0A0D7B.quest_desc": {
-      "englishFingerprint": "2cc8ba3970c5c0fa40dd3b359f8540c11900b9ce6dd900bff1cfea84cba61ce8",
+      "englishFingerprint": "708c7a7f40b0cb06ab55b9906541ca68359ffb9ce3e1ba916cff876f9f808099",
       "text": [
         "В глубинных коридорах бродит &6Daemonium Cruoris&r — охотник за кровью, один из десяти видов этого царства.",
         "Убейте одного, чтобы внести его в реестр. В более глубоких комнатах встречаются более редкие виды."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.29953F9E8F0A0D7B.quest_subtitle": {
       "englishFingerprint": "dbb101015aad63e4a8666546a4f04bbf9d129be218e7e272734ba4cefd3ee0fc",
@@ -5301,14 +5301,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.29B003254299103C.quest_desc": {
-      "englishFingerprint": "4f844fc1cc53312ce0d1db69cc68131a4b64c68919348fc31f0df85a8a26df1d",
+      "englishFingerprint": "e071a562890b697f589351edfe4c00f2634dc2abb52d9590805423fac5688dbe",
       "text": [
         "Большие и великие самоцветы помещают целые резервуары в одну ячейку инвентаря.",
         "",
         "Для большого самоцвета нужны Tabula Spiritus, слабый кровавый осколок и кристалл Spiritus. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.29B003254299103C.quest_subtitle": {
       "englishFingerprint": "41961286a5cb4db9d55f783781e916ad3d744ed00f76cde9b30263d11d09c52d",
@@ -5590,13 +5590,13 @@
       "untranslatedAuthorFingerprint": "ccda6872253cec96b1290ec82fe0ac7a7dbab70e2be55ce85839820f1d3446bb"
     },
     "quest.2C0A6D0EC40C766A.quest_desc": {
-      "englishFingerprint": "4aee067667cba9ff7134c8072d6f6f3d2d461f50a2b1677ce327488d1fb3f71b",
+      "englishFingerprint": "fa3bf837894f0a2c03adf7371313e73d7dda06fe58608b5250c65bb2bc9ea210",
       "text": [
         "В глубинных коридорах бродит &6Daemonium Ignis&r — пылающий, один из десяти видов этого царства.",
         "Убейте одного, чтобы внести его в реестр. В более глубоких комнатах встречаются более редкие виды."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.2C0A6D0EC40C766A.quest_subtitle": {
       "englishFingerprint": "dbb101015aad63e4a8666546a4f04bbf9d129be218e7e272734ba4cefd3ee0fc",
@@ -5639,14 +5639,14 @@
       "reason": "Имя Brontes передано как Бронт; двухцветная последовательность сохранена."
     },
     "quest.2C178EF05E31AE9A.quest_desc": {
-      "englishFingerprint": "ec996f88afba6a27f32cd2d45413a4b64ea05ef50f92aeee9d6078ec383cb3eb",
+      "englishFingerprint": "5e5c6949b6772435b98bcc9efd652b973093c513a6307ecb9a76118c6eee9f71",
       "text": [
-        "Внутри каждая &6печать подземелья&r требует &lпростой ключ подземелья&r: его можно найти только в этих сундуках, а создать нельзя. Принесённый с собой ключ ничего не откроет.",
+        "Для каждой &6печати подземелья&r нужен &lпростой ключ подземелья&r из местных сундуков. Принесённый с собой ключ ничего не откроет.",
         "",
         "В здешних сундуках лежат зачарованное снаряжение, помазания, Spiritus и первые культуры тау."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.2C178EF05E31AE9A.quest_subtitle": {
       "englishFingerprint": "6bfa3a758e91c98eb850b66b02bb31613144d4dc2371efb8447fdc641d69eb26",
@@ -5866,14 +5866,14 @@
       "reason": "Ручной перевод; сохранены тип, абзацы, коды оформления, числа и названия клавиш. Термин Swet согласован с авторским ru_ru: сладень."
     },
     "quest.2E22A601DC126B7B.quest_desc": {
-      "englishFingerprint": "628fbb79ca5bab8d32816b9761505e87dec657177e956578986599c00ea6b71d",
+      "englishFingerprint": "2e4e13b6510dce7f4a158417899925f5a81d52127123e7bc2e2898ebab2b221d",
       "text": [
         "&6Spiritus&r — вторая экономика: валюта душ вместо крови. Его получают с разумными клинками или убивая цели, помеченные кинжалом.",
         "",
         "Россыпь Spiritus всё загромождает: ей нужен самоцвет."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Техническое имя ресурса Spiritus сохранено."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.2E22A601DC126B7B.quest_subtitle": {
       "englishFingerprint": "dd5a1bfa0011d0316cec43047721ba0be9a4c12e1c7f0bf01519b81020fa8fcb",
@@ -6332,14 +6332,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.332F3C08E4014F63.quest_desc": {
-      "englishFingerprint": "2de89a203bb8301bc59c371a16aed691df2e5c3981ddedb690945131f0df2a3f",
+      "englishFingerprint": "cbc9ac63e27b990367084cc49ed4c6331bca78c8b74d3e5944c5741cc63135db",
       "text": [
         "&6Накопитель духов&r — парящий резервуар на 1,000 Spiritus одного аспекта, откуда их может забирать сеть маршрутизации.",
         "",
         "Атанор создаёт его из частицы Animus, обычного самоцвета, Tabula Spiritus, осколка Raw, кровяного резервуара и 2,000 mB EV в чанке с запасом 45 Raw."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.332F3C08E4014F63.quest_subtitle": {
       "englishFingerprint": "d1e96f23ab05d46b1588562d8bbea09d14aeeca8363b0e0e4721f7ecaab98992",
@@ -6757,14 +6757,14 @@
       "reason": "Переведено вручную; сохранены смысл, структура, числа, цвета и функциональные макросы. Имена предметов и существ сверены с native RU соответствующих модов, где доступны."
     },
     "quest.3617A216FF8BC06C.quest_desc": {
-      "englishFingerprint": "d16853485415e1577962c0048617611e4b42f286f9b93bb9668225d0564c3506",
+      "englishFingerprint": "68302eec18702ff5ec5591a771e22744e675c4114275644ec404c01ccc20f9d9",
       "text": [
         "Каждое путешествие собирает подземелье заново, как пазл: комнаты те же, карта новая.",
         "",
         "Ищите &6пространственные искажения&r — залы со щупальцами пустоты, скрывающие вход в шахты или дверь Бригадира. Само царство предупреждает об их появлении."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.3617A216FF8BC06C.quest_subtitle": {
       "englishFingerprint": "bc2151375b3b7fcfde3f68d172f9af33e50ad2b64b376f15f027f8240c18a96d",
@@ -6882,14 +6882,14 @@
       "reason": "Переведено вручную; смысл, количества, единицы, тип и порядок абзацев и форматирование сохранены."
     },
     "quest.36BA45620B2BED5B.quest_desc": {
-      "englishFingerprint": "32d073bedac9835169ef23d7c08748216c191a046df7a8a0281d9667cb3820ca",
+      "englishFingerprint": "5d81ac25c8135394dd235598f92354a4aaa9531a77bc2de5368ead894f8dbde9",
       "text": [
         "&6Руны сферы&r увеличивают вместимость Anima сверх предела даже божественной сферы.",
         "",
         "Если и лучшей сферы недостаточно, это следующий способ увеличить запас. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.36BA45620B2BED5B.quest_subtitle": {
       "englishFingerprint": "04cf78dcbabf75b9c0a10977e4747782d66fa98099c223855e8ba90d8a9b363b",
@@ -7097,14 +7097,14 @@
       "reason": "Переведено вручную; смысл, количества, единицы, тип и порядок абзацев и форматирование сохранены."
     },
     "quest.383F7F715C60252B.quest_desc": {
-      "englishFingerprint": "495675029d6ac88a75e12ccdfc230c4372dff01bc06337f745c7c608d441b218",
+      "englishFingerprint": "ecead2b07675a32365675b3a193b9da0542a70c8ea2b3f1b5fb481fded849b43",
       "text": [
         "II уровень снова расширяет алтарь. Больше мест для рун позволяет собрать первую полноценную схему: рабочее сочетание скорости и вместимости.",
         "",
         "Он также открывает рецепты алтаря, необходимые для средней части мода."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.383F7F715C60252B.quest_subtitle": {
       "englishFingerprint": "cd2d38e12cb7a53c885286564a8fef80ef6d2fac6442257796440e9460f290ab",
@@ -7622,14 +7622,14 @@
       "reason": "Название сверено с авторским ru_ru exact Eternal Starlight 0.9.1; исходный цвет сохранён."
     },
     "quest.3CA324BE8531F253.quest_desc": {
-      "englishFingerprint": "3ba704d324c79b84cc1a82f0981f5f8a23d0009db3b9c7b15b34a9002dee2964",
+      "englishFingerprint": "f6b69331c98c7efcbab57aa08b101c02ff5592e62ba7108fc1b84c00071f2243",
       "text": [
         "&6Слабый осколок крови&r получают в атаноре после постройки этой машины.",
         "",
         "Он открывает большой самоцвет и последующие рецепты."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.3CA324BE8531F253.quest_subtitle": {
       "englishFingerprint": "82351f4b62d9427d6db24bd40462354e0c860e4743d1a2439e3c5e24d6ad5cbe",
@@ -7839,13 +7839,13 @@
       "untranslatedAuthorFingerprint": "eae895e7dd16b9fb67c59672c9cd2d2d2e820b96337347fbad1797fb2027a6dd"
     },
     "quest.3E563EED3D77FC35.quest_desc": {
-      "englishFingerprint": "a0e5fc7b25882455d181138dda54a79bb3657f614160eae6764bb16588770e03",
+      "englishFingerprint": "4c48388282eba012966823c8df1ce4c18fb370b31efca73e53892021fc67aef2",
       "text": [
         "В глубинных коридорах бродит &6Daemonium Animaris&r — охотник, связанный с аспектом души, один из десяти видов этого царства.",
         "Убейте одного, чтобы внести его в реестр. В более глубоких комнатах встречаются более редкие виды."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.3E563EED3D77FC35.quest_subtitle": {
       "englishFingerprint": "dbb101015aad63e4a8666546a4f04bbf9d129be218e7e272734ba4cefd3ee0fc",
@@ -7907,14 +7907,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.3EC65211B94462DA.quest_desc": {
-      "englishFingerprint": "838c258aa61ff4bb50cf2f797f5757513509cc03bde3ba23f5053cb7049f3a10",
+      "englishFingerprint": "639b0dde96d83b0bb76ced895646b992e8dcce666fe9c45f53a864d9efca2b4c",
       "text": [
         "&6Частицу Animus&r можно найти только среди добычи царства. Без неё не создать накопитель духов.",
         "",
         "Сохраняйте каждую найденную частицу. Необязательное напоминание."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.3EC65211B94462DA.quest_subtitle": {
       "englishFingerprint": "15b54350700da87e35f1f64a8444d3f6917c175ccd184f816f33585ba29dcd20",
@@ -7929,14 +7929,14 @@
       "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
     },
     "quest.3ECB062B99C4E4A5.quest_desc": {
-      "englishFingerprint": "497d48c58f9a60c3cbb6beaca247e14802544079f4a9250d822d8e4e8c2baf98",
+      "englishFingerprint": "99752982b23ad418f5cec2a8ad346c6e0aa39e323a4e32a96bf459e815f6e7cb",
       "text": [
         "&6Телепозер&r меняет местами блоки между двумя отмеченными точками или переносит вас между ними.",
         "",
         "Поздний инструмент для перемещения спаунеров, посевов и себя самого. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.3ECB062B99C4E4A5.quest_subtitle": {
       "englishFingerprint": "c9ad18e1af01235b55e89544bb1eb5af48ab6ba311d1edaa96618b51fbeeb1b1",
@@ -7982,14 +7982,14 @@
       "reason": "Ручной перевод с сохранением типа, структуры, чисел и функциональной разметки."
     },
     "quest.3F2FE793CE5052F0.quest_desc": {
-      "englishFingerprint": "fb7ac8dad0f3be3f7fa789825149fa6b2664eebfd9e986e50a404013949f51f3",
+      "englishFingerprint": "bee4d0179deac407380124be0974d1f43b28384501431a13895798c98aded779",
       "text": [
         "&6Сеть маршрутизации&r — логистика мода: узлы, каналы и маршрутизаторы перемещают предметы, жидкости и Spiritus между машинами.",
         "",
         "Благодаря ей алтарь, горнило и самоцветы перестают нуждаться в вашем участии."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Техническое имя ресурса Spiritus сохранено."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.3F2FE793CE5052F0.quest_subtitle": {
       "englishFingerprint": "a8bbfc71f5e2c217c1034cc01757a4022678058eed737af764f30acbbbf7c5dc",
@@ -8136,14 +8136,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.40C32A4F6DE4B782.quest_desc": {
-      "englishFingerprint": "1ebac69a83893db6f06f9f39b4e0338b1a9be89bfa1317c44b5ab142987ed60b",
+      "englishFingerprint": "3bda0bf160a7f9bd3c3997afc2bdb1c7a9807572efcfbd581a4da5d0365bc3ae",
       "text": [
         "&6Атанор&r — третий главный рабочий стол: горнило, создающее осколки, накопители и сложные реагенты, питаемые аурой.",
         "",
         "Ему одновременно нужны EV, аура и материалы. Перед запуском проверьте измеритель."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.40C32A4F6DE4B782.quest_subtitle": {
       "englishFingerprint": "d6a2b0b856b2b1c2ad0cf1a7e900152a3f4ddd7ea7ad6ee3d6547869d98bb5c0",
@@ -8223,14 +8223,14 @@
       "untranslatedAuthorFingerprint": "3c3e2093df27635ef35caa39fb635393aeb9e911070dccd915376016ede073ee"
     },
     "quest.419DB4A2A5A5FC58.quest_desc": {
-      "englishFingerprint": "61872c28aa8c8f34b0e2a6ab3130756bc8f624546a69e4fae80b06faf3157955",
+      "englishFingerprint": "bcfd7b17b48342e23fe3d73a53547e7f0314e6a11d7b47b903e325d2ce7bc535",
       "text": [
         "&6Бригадир&r руководит глубинными разработками. Это главный босс царства.",
         "",
         "Убейте его ради ценной добычи: демонита и деталей для адской ковки."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.419DB4A2A5A5FC58.quest_subtitle": {
       "englishFingerprint": "143f0a189952f89e28145152d0286b4da6ff39d260aef541058f5924605cf71c",
@@ -8411,14 +8411,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.4393ADF3E4C8B0D4.quest_desc": {
-      "englishFingerprint": "994f75be8d79d563360533f0c18ae1d1864fc4660f23134cdac17517bedb70b7",
+      "englishFingerprint": "550a36dfb6af4fb47e00d05c2e8abb4f3cee728b23b0cd1b452de967e263f536",
       "text": [
         "У Spiritus пять аспектов: &6Raw, Ruina, Invictus, Nihilum, Vindicta&r. Для разных работ нужны разные аспекты.",
         "",
         "Аура учитывает их отдельно. Чтобы начать работу с аспектом, нужно насытить им чанк. Необязательный урок."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Сохранён точный перечень пяти названий аспектов, включая Raw, и имя Spiritus."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.4393ADF3E4C8B0D4.quest_subtitle": {
       "englishFingerprint": "062e5bc2d6cd6d800263f7fe62b62b0a5a66853bec61b646c5afbd95d8c55342",
@@ -8513,13 +8513,13 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.4476319FD2019185.quest_desc": {
-      "englishFingerprint": "59e87e2afe6d3e9d2e04d4d53fc3a01314b7aad40f4d9dfefa833369d726c3d4",
+      "englishFingerprint": "dd175382395ded803fedb2fd41ecec45cecfdf7e743bea225a04aa10709c855d",
       "text": [
         "В глубинных коридорах бродит &6Daemonium Voraxis&r — вечно голодный, один из десяти видов этого царства.",
         "Убейте одного, чтобы внести его в реестр. В более глубоких комнатах встречаются более редкие виды."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.4476319FD2019185.quest_subtitle": {
       "englishFingerprint": "dbb101015aad63e4a8666546a4f04bbf9d129be218e7e272734ba4cefd3ee0fc",
@@ -8541,14 +8541,14 @@
       "untranslatedAuthorFingerprint": "f92285a27bcdc61b00e7bd900b76893dad24981a200a3acbf0828626ffa6cfcf"
     },
     "quest.44DC32A27B02CDB8.quest_desc": {
-      "englishFingerprint": "12286144b4173653e303ba8d755ed6f706f27f84962da87748cdefc9969ee05a",
+      "englishFingerprint": "c96fdfae90384ce3de4358dbfb958457c46277f01cb1f8e9d945a3c24dc2143c",
       "text": [
         "&6Хранение&r и &6привязанные сокровища&r превращают вашу печать в дополнительные карманы.",
         "",
         "Полезно в долгих походах по подземельям, когда инвентарь быстро заполняется. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.44DC32A27B02CDB8.quest_subtitle": {
       "englishFingerprint": "34cb64ec143623f0d4bca931d234ce4d752b23d249bc31f6313bd4707ed564d2",
@@ -8662,16 +8662,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.459F6257FB16AC47.quest_desc": {
-      "englishFingerprint": "f33de871ec81d32aea1f698beeac48ff1794961ece0293144ce54bce20de9226",
+      "englishFingerprint": "3ffee5efbbb9259720445b3ec454c22639065860e4bc075c94014d06fdb22319",
       "text": [
         "Последнее кольцо завершает Ara Vitae. Теперь для каждого семейства рун доступен высший уровень.",
-        "",
-        "Алтарь, начавшийся с одного блока, превратился в собор.",
         "",
         "Алтарь, начавшийся с одного блока, превратился в собор."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены. Повтор последнего абзаца есть в авторском английском и намеренно сохранён."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.459F6257FB16AC47.quest_subtitle": {
       "englishFingerprint": "4c6281e445b46cd5fbe74dd98947c5008fe21962c72514fbae28b6c3654cb4c2",
@@ -8735,14 +8733,14 @@
       "reason": "Название сверено с авторским ru_ru exact Eternal Starlight 0.9.1; исходный цвет сохранён."
     },
     "quest.46122A9389875512.quest_desc": {
-      "englishFingerprint": "bf7022840cdb36dd6f068d245cc48e5bc6bc1d0d892dbfb6231db58f942009b2",
+      "englishFingerprint": "224ffe50e7f7711be6bc10a6651b7f3a195ed06244c6fce12fbf2f8cbd1313ad",
       "text": [
         "&6Ритуалы&r — схемы из ритуальных камней вокруг главного ритуального камня. Они создают мощные разовые эффекты: от работы ферм до прорыва в другое царство.",
         "",
         "Проектировщик ритуалов планирует схемы, а прорицатель показывает, что нужно выбранному рисунку."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.46122A9389875512.quest_subtitle": {
       "englishFingerprint": "3e2ed94e96044359e7c29f0abd2c5b5a0ed395786ff94e4164de847eb7f6093d",
@@ -8764,14 +8762,14 @@
       "untranslatedAuthorFingerprint": "595c76a8a216af8b44ec1b70487b3c7a14568f41a0fc0f0203b98c62686d1af7"
     },
     "quest.4694863405CFB97B.quest_desc": {
-      "englishFingerprint": "0d93ab4375e554d074b870405abc08abe0ba305111751edea707409f4bb64340",
+      "englishFingerprint": "2ff1987b4c2c64324e5e0f469389f6e4eb0fdff25502aec7620f212ef5967999",
       "text": [
         "&6Шахты&r — глубинный уровень царства: двери для шахтных ключей, более свирепые демониумы и руда, ради которой стоит прийти.",
         "",
         "Шахтные ключи встречаются среди добычи Бесконечного царства."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.4694863405CFB97B.quest_subtitle": {
       "englishFingerprint": "0f541df0d5cf4941fc8306ed6847b81c518f1829547ca4d4e04c2b8d224dac5f",
@@ -8932,14 +8930,14 @@
       "reason": "Ручной перевод текущего EN; сохранены механика, структура и форматирование."
     },
     "quest.4840F41B536529E3.quest_desc": {
-      "englishFingerprint": "7de24a44cd7ed68d1ee15432dc8ba044a31e5f7f1087439e97ee4105e8dae12e",
+      "englishFingerprint": "fd534568153c7870c0ed0452f33c1f5d79d7af468eab185262d83c3ba1100a8d",
       "text": [
         "&6Метательный кинжал с покрытием&r несёт помазание на клинке. Одного броска достаточно, чтобы цель получила эффект нанесённого состава.",
         "",
         "Помогает ослабить тех, кто не станет спокойно ждать второго кинжала. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.4840F41B536529E3.quest_subtitle": {
       "englishFingerprint": "e66ad836147d8305df875dbc9a568e85974e2bfb016551dcf2a9f54c93b735bb",
@@ -9126,14 +9124,14 @@
       "reason": "Переведено вручную; смысл, количества, единицы, тип и порядок абзацев и форматирование сохранены."
     },
     "quest.499B8461225D3E74.quest_desc": {
-      "englishFingerprint": "43469f273fa9a6c77fbdb3ea7ac82f539fb7061bcb2f78e6534cc3d1a74f3fb5",
+      "englishFingerprint": "8e6ae65ef8d969b1aedef0d60862343a8c3590e594d28ca13015528f6f46939c",
       "text": [
         "Tabula готовит &6помазания&r — временные зачарования, которые наносят на клинки и инструменты перед работой.",
         "",
         "Острота — для вечера с боссами, удача — для похода в шахту. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.499B8461225D3E74.quest_subtitle": {
       "englishFingerprint": "50fdd9b579a19a7213b4cbd6154363a1f15e9b58b2313a6bba96009e09dae96e",
@@ -9222,14 +9220,14 @@
       "reason": "Переведено вручную; структура, количества, единицы, клавиши, цвета и функциональные макросы сохранены. Термины AE согласованы с native RU там, где перевод доступен."
     },
     "quest.4AE0C2D2D8D145F6.quest_desc": {
-      "englishFingerprint": "a6e47521402aacd6ace2caf3165c7381ce9e62f292d56dc1dc55b2ff0e3a9c92",
+      "englishFingerprint": "7f610e1904b9ce99df19f5318232ade30eb1f2434671195f186abd59293a9d22",
       "text": [
         "С глубиной царство становится богаче: более глубокие печати, лучшие сундуки, частица и босс.",
         "",
-        "Дополнительный маршрут для самой сложной части финала. Необязательно."
+        "Дополнительный маршрут для самой сложной части финала."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.4AE0C2D2D8D145F6.quest_subtitle": {
       "englishFingerprint": "6bfa3a758e91c98eb850b66b02bb31613144d4dc2371efb8447fdc641d69eb26",
@@ -9527,16 +9525,14 @@
       "reason": "Переведено вручную; смысл, количества, единицы, тип и порядок абзацев и форматирование сохранены."
     },
     "quest.4EBC5B191A7B12D9.quest_desc": {
-      "englishFingerprint": "5c45ce8d34c578990e22d90cc5c207cbf568034327963f083358da1b597e7850",
+      "englishFingerprint": "15d0533166acfbc37aefb81b3b1c764f01a22ae5cb001ff34e67ab174b39eddd",
       "text": [
-        "Руны окружают алтарь, и каждое семейство меняет его: скорость, вместимость, жертвоприношение, сфера и другие. Все начинаются с &6чистых рун&r.",
+        "Руны окружают алтарь. Каждое семейство влияет на него по-своему — скорость, вместимость, жертвоприношение, сферы и многое другое. Основой служат &6пустые руны&r.",
         "",
-        "Сделайте партию: руны понадобятся следующим кольцам.",
-        "",
-        "Сделайте партию уже сейчас: руны понадобятся следующим кольцам."
+        "Сделайте сразу несколько. Они понадобятся для следующих колец."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Оба похожих абзаца Craft a batch из8.4 сохранены отдельно; дубликат не удалялся."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.4EBC5B191A7B12D9.quest_subtitle": {
       "englishFingerprint": "8ef5e48395e495c9f82dc543a22bc37b1607c0ade513362eae273704a856208b",
@@ -9563,14 +9559,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.4EE580588CC10C4E.quest_desc": {
-      "englishFingerprint": "726bf68653732af7b6288b554ce914d31a420f7daa183ceaba1a73d387fe21f9",
+      "englishFingerprint": "6131d5572c197ac8d5299d1d3242641099c9a2113f463c94ff7d29f15c6fefe3",
       "text": [
         "&6Демонит&r добывается в глубинах царства: гравий, осколки и необработанные куски его собственного металла.",
         "",
         "Вся поздняя игра рассчитана на эту руду."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Смысл, тип, порядок абзацев и форматирование сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.4EE580588CC10C4E.quest_subtitle": {
       "englishFingerprint": "5e6ec5f57fff5467b938f1598390a6d47bd0e49b45d9bc38818f85f8985d3b8f",
@@ -9627,14 +9623,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.4F77EDCEB49EB67F.quest_desc": {
-      "englishFingerprint": "2543c4cf3c22f906feff4ce69cf2b809644c8f9ed38da603f0b0c1dd3c82faf3",
+      "englishFingerprint": "6e476ed6108098e21aab7b2adc78cc909367c503d89147a3c251b061ced1be99",
       "text": [
         "Руны сферы и скорость алтаря усиливают друг друга. Полностью развитое кольцо поддерживает даже расход уровня Divinus.",
         "",
-        "Необязательная настройка для терпеливых. Необязательно."
+        "Необязательная настройка для терпеливых."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Имя уровня Divinus сохранено."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.4F77EDCEB49EB67F.quest_subtitle": {
       "englishFingerprint": "e0505feffc48882c01e6968b3dec7d017211a7075db9fb364df00b8575e68d86",
@@ -10059,12 +10055,12 @@
       "reason": "Ручной перевод текущего EN; сохранены механика, структура и форматирование."
     },
     "quest.538E28637FF76912.quest_desc": {
-      "englishFingerprint": "96942d238acfe168fcbc0940bbe961ab3e742e07baebfd739874867057c0d5aa",
+      "englishFingerprint": "83f48ffbda00e6aba24063adf20092d0061aaee86e23048926f819790d58dd4f",
       "text": [
-        "Это задание создано &6командой AllTheMods&r или &2участником сообщества&r для использования в сборках AllTheMods. \\\\n\\\\nПоскольку все сборки &6AllTheMods&r распространяются на условиях &e«Все права защищены»&r, это задание нельзя использовать в публичных сборках, выпущенных не &6командой AllTheMods&r, без её явного разрешения. \\\\n\\\\nЗадание намеренно скрыто. Если вы его видите, значит, включён режим редактирования."
+        "Этот квест создан &6сотрудниками AllTheMods&r или &2участником сообщества&r для сборок AllTheMods. \\n\\nВсе сборки &6AllTheMods&r распространяются на условиях &eAll Rights Reserved&r, поэтому без явного разрешения квест нельзя использовать в публичных сборках, выпущенных кем-либо кроме &6команды AllTheMods&r. \\n\\nКвест намеренно скрыт. Если вы его видите, у вас включён режим редактирования."
       ],
       "decision": "translated",
-      "reason": "Обновлено по текущему английскому8.4, старые механики/описания не перенесены. Авторское уведомление переведено без изменения условий; сохранена увеличенная глубина экранирования переводов строк официального8.4."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.538E28637FF76912.title": {
       "englishFingerprint": "6c318589d8960b7eba59dbf85b23a57f2277c54f0904d26e1f08cade35617870",
@@ -10128,14 +10124,14 @@
       "untranslatedAuthorFingerprint": "868ff4a07c2324100cd25a8e183ad860bd2223636dccdd38f8210173a55dc9da"
     },
     "quest.54AB11938676D4C7.quest_desc": {
-      "englishFingerprint": "48fe8d667f39819073c63e61b32b8c73b0ca99f4365af8e631f6163722d06a66",
+      "englishFingerprint": "5567efd1c43e35cf06e863a13ac3914264adf304448a6788ac9ecb6f8f089bcb",
       "text": [
         "Этот верстак удваивает обычные руды с помощью реагентов: железо, золото, медь и прочее превращаются в двойной выход продукта.",
         "",
         "Каждая порция обрабатывается медленно, зато терпеливая база получает удвоение бесплатно. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.54AB11938676D4C7.quest_subtitle": {
       "englishFingerprint": "747b079c7ef63d423504677d57088772f91c008158511a5fed421f1c1713cdba",
@@ -10312,14 +10308,14 @@
       "reason": "Название сверено с авторским ru_ru exact Eternal Starlight 0.9.1; исходный цвет сохранён."
     },
     "quest.564AD8763F753C74.quest_desc": {
-      "englishFingerprint": "18439225a319d070193d9a9a6cca21edd692aabdcb51a38e1fde10ca53c095f2",
+      "englishFingerprint": "f73c1ed3857a9d1908114dd802c96eb80e294936c588bfba34f4d1668f996647",
       "text": [
         "Tabula Vitae также наполняет &6алхимические флаконы&r: из Anima здесь варят питьевые, туманные и взрывные составы с различными эффектами.",
         "",
         "Здесь готовят и боевые флаконы, и полезные в хозяйстве смеси."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.564AD8763F753C74.quest_subtitle": {
       "englishFingerprint": "ef4c1d16dcc458aa2a5647467caaa4ac9bf7e8b58fbaa163e2ff244ded0b8181",
@@ -10359,14 +10355,14 @@
       "reason": "Название сверено с авторским ru_ru exact Eternal Starlight 0.9.1; исходный цвет сохранён."
     },
     "quest.56983FF3D82AF789.quest_desc": {
-      "englishFingerprint": "adab31d48c998b51ce1cbc5e3ce046d6c08f6c8f3521dbe2f8a5c2e5b997dc92",
+      "englishFingerprint": "7c277080191ac4290ce0b6b3daa74e6b536fe11269aab36d4ea99d6036579717",
       "text": [
         "&6Несовершенные ритуальные камни&r сами по себе вызывают небольшие разовые эффекты: смену дня и ночи, дождь и другие быстрые трюки.",
         "",
         "Дёшево, мгновенно, удобно для знакомства с системой. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.56983FF3D82AF789.quest_subtitle": {
       "englishFingerprint": "35dc69eba3a4caee9cc3f851218217de1de19a46b4043ad17e1eeae7959088a9",
@@ -10409,14 +10405,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.56DDCB2865CEB9D3.quest_desc": {
-      "englishFingerprint": "afffdfb5c274453f423f86e90898dd8b3461cf6fa0e1acee8a32e38fff351962",
+      "englishFingerprint": "9682f00782afd0e7c56e5cfe7054a79fc670f1395befd25b387b76332a63dea6",
       "text": [
         "&6Измеритель ауры Spiritus&r показывает пять шкал текущего чанка прямо перед глазами, пока лежит у вас в инвентаре.",
         "",
         "Присядьте, чтобы увидеть точные значения: Raw, Ruina, Invictus, Nihilum, Vindicta, от 0 до 100 каждое."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.56DDCB2865CEB9D3.quest_subtitle": {
       "englishFingerprint": "10f6219cadc768a27ed4b2b066515650c04dd370cb085614d104d49f868b5093",
@@ -10453,14 +10449,14 @@
       "reason": "Переведено вручную; структура, количества, единицы, клавиши, цвета и функциональные макросы сохранены. Термины AE согласованы с native RU там, где перевод доступен."
     },
     "quest.56F4E4845B8F12BB.quest_desc": {
-      "englishFingerprint": "e24f499225a031ca50d39ca822951836815259ab06da711150f741544c86a01b",
+      "englishFingerprint": "aaa8090ae2d2682f6ba60b67d60c5532da0447a76e47edbfb7b0ccb36a29fe17",
       "text": [
         "Привязав сферу, нажмите ею правую кнопку мыши рядом с алтарём, чтобы пожертвовать свою кровь: чаша наполнится EV. Вдали от алтаря сфера сохраняет подношение на потом.",
         "",
         "EV в чаше расходуется на создание &6Tabula Rasa&r — основы почти для всех печатей — и многого другого."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.56F4E4845B8F12BB.quest_subtitle": {
       "englishFingerprint": "5b8bbac115ef1b24da23c528f194b7b5ce03643809b1e776ad383d12aaa953fc",
@@ -10531,14 +10527,14 @@
       "untranslatedAuthorFingerprint": "01a90945ca95ff19b3691d6cadeb374018ba7892c4e3236da72d7aee573d7864"
     },
     "quest.5785D68A5F1ED2D2.quest_desc": {
-      "englishFingerprint": "c43d33bdb80de8659171acfd2f4beab58a8e62c0949c54aac7653bbc7e9ea5b9",
+      "englishFingerprint": "a48d1e6cbe4368102a954c79a4fe7452f744fef8ca6cc130d563c6bed873ab5d",
       "text": [
-        "&6Тау&r растёт только в Царстве демонов: плоды тау, насыщенное тау и масло тау можно получить лишь внутри.",
+        "&6Тау&r растёт только в Царстве демонов. Там можно получить слабый тау, сильный тау и масло тау.",
         "",
         "Оно нужно для сада благовоний и алхимии среднего уровня. Соберите его, пока будете там."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.5785D68A5F1ED2D2.quest_subtitle": {
       "englishFingerprint": "9fe436914f06a4916d4f9849c0c512da6a710fd3234e39f3bcc52fb65e934bb5",
@@ -10616,14 +10612,14 @@
       "reason": "Ручной перевод; сохранены тип, абзацы, изображения, коды оформления и числа. Названия AllTheMods, Terraria и лицензия All Rights Reserved сохранены."
     },
     "quest.58248AF507380501.quest_desc": {
-      "englishFingerprint": "32edd59b2a6724df2e850c72f87e7691457f6ca5741dafd1acd9990beae67da3",
+      "englishFingerprint": "cfa63de2b27afdad534db164b016dc2096f4d4fa68f126c6538f8cf164fd4aa1",
       "text": [
         "Снимайте зачарования со снаряжения, которое вам уже не подходит, и сохраняйте их для повторного использования.",
         "",
         "Ненавязчивый способ переработать добычу из подземелий. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.58248AF507380501.quest_subtitle": {
       "englishFingerprint": "931ca5fd45a06f02944f8e36baa4d05fc1a0622bd1aaaf5bb9e796566955035d",
@@ -10903,14 +10899,14 @@
       "reason": "Переведено вручную; смысл, количества, единицы, тип и порядок абзацев и форматирование сохранены."
     },
     "quest.5A99B71DB0C6A42A.quest_desc": {
-      "englishFingerprint": "a6656392d2265a42746cf6aae4538e29c407245cef61e301e70188aad3c363d9",
+      "englishFingerprint": "20d308bd505dd0e337284807a8048dba03c485d7cecf2c09dfe4c14ebdc6e242",
       "text": [
         "Печати бывают разных уровней. Простые ключи открывают Преддверие; для дверей в глубине нужны &6шахтные ключи&r и кое-что посерьёзнее.",
         "",
         "Любой ключ находят среди добычи внутри царства. Их никогда не создают."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.5A99B71DB0C6A42A.quest_subtitle": {
       "englishFingerprint": "6bfa3a758e91c98eb850b66b02bb31613144d4dc2371efb8447fdc641d69eb26",
@@ -10945,14 +10941,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.5AA17C1657E8E5DE.quest_desc": {
-      "englishFingerprint": "75ff8e672a820410d4e91bd56aad08d9b78ff1f5419a1e6bd16e091716c61f76",
+      "englishFingerprint": "12036b6f15a909521684197096a0cefd7327f6586e42dd36cb9c314fbc8fbef7",
       "text": [
         "Разумное снаряжение развивается, только когда его носят и используют. Дайте ему работу.",
         "",
         "Чем дольше оно служит вам, тем лучше становится. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.5AA17C1657E8E5DE.quest_subtitle": {
       "englishFingerprint": "cf572cd5fa6a67e1bf72f81039f41acd12b1364adab3529ad9a9b117427f7942",
@@ -10996,14 +10992,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.5ACB4565C6B2466C.quest_desc": {
-      "englishFingerprint": "9ab704e198e34dd4bb774472cb66e24341df85b063a64dff197dcf09be12cc7e",
+      "englishFingerprint": "46a0b0953a260601444c7a5ccf0a62319377caedb9f1c5b00118c5a4e95c1610",
       "text": [
         "Подайте на тигель &lсигнал редстоуна&r, чтобы обратить процесс: пустой самоцвет внутри будет &lнаполняться&r аурой чанка, а не отдавать её.",
         "",
         "Насытьте ауру одним аспектом и оставьте самоцвет заряжаться — он примет этот аспект."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.5ACB4565C6B2466C.quest_subtitle": {
       "englishFingerprint": "408bd3470cadf77238275465f7fde9434ca7007a110867c3c54c8c81d4982ccd",
@@ -11146,13 +11142,13 @@
       "reason": "Переведено вручную; смысл, количества, единицы, тип и порядок абзацев и форматирование сохранены."
     },
     "quest.5BDD9D290D63ECE7.quest_desc": {
-      "englishFingerprint": "5561f4f1a41cc408f0ba91c0cfe9dca7371be2cc954b0d6dca7416d20d4a0555",
+      "englishFingerprint": "9813c2b99ef04ef34cbecc8d12e003de7033496cd95ef7c788e8bc8498e60321",
       "text": [
         "В глубинных коридорах бродит &6Daemonium Rancoris&r — злобный, один из десяти видов этого царства.",
         "Убейте одного, чтобы внести его в реестр. В более глубоких комнатах встречаются более редкие виды."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.5BDD9D290D63ECE7.quest_subtitle": {
       "englishFingerprint": "dbb101015aad63e4a8666546a4f04bbf9d129be218e7e272734ba4cefd3ee0fc",
@@ -11204,14 +11200,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.5C3EA8B4F5949406.quest_desc": {
-      "englishFingerprint": "22f1bb0bdcba66f7b8f7ba7dc1b8f28a08633ad25585f1ed3950cefeb6b8e66a",
+      "englishFingerprint": "ba27dea8c85fe193ccab9f6f327c88f04ace306feb3cd257ba211faac9dcc5f2",
       "text": [
         "&6Кузница адского пламени&r — второй верстак: здесь создают разумное снаряжение, улучшенные самоцветы Spiritus и предметы для средней части мода.",
         "",
         "Она расходует Spiritus и EV, поэтому перед серьёзной работой наладьте поступление обоих ресурсов."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.5C3EA8B4F5949406.quest_subtitle": {
       "englishFingerprint": "ac822cf125d21585dc69592382c72df784b9d1f45eacccbeb631f35b3fbb7dbd",
@@ -11260,14 +11256,14 @@
       "reason": "Официальное название мода Ars Creo сохранено."
     },
     "quest.5C7581C81669C499.quest_desc": {
-      "englishFingerprint": "8ac38a9ede6a9e2bb0e4d880e881c46c8dd4fc2bcdbffe94e5f333243c64e96a",
+      "englishFingerprint": "3c4ccae6a569855ed7f0b692d21e15ee323e1b36823571c18c87704cf6bde745",
       "text": [
         "&6Быстрый шахтёр&r ускоряет кирку, &6зелёная роща&r выращивает посевы, &6магнетизм&r притягивает выпавшие предметы.",
         "",
         "Классический набор полезных инструментов. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.5C7581C81669C499.quest_subtitle": {
       "englishFingerprint": "051ff5f9a469cb9f5c238490380d5ffbd5cb7ee514d7c2d85a4a76ca81273565",
@@ -11571,14 +11567,14 @@
       "reason": "Ручной перевод с сохранением типа, структуры, чисел и функциональной разметки."
     },
     "quest.602884068EC40EDB.quest_desc": {
-      "englishFingerprint": "e1b183eac259bdce4b2f19c6b3a7c49d406d2b72e23dce019efb8280acb2abe5",
+      "englishFingerprint": "288dab8dcfdfb9c9473a6835a66cf1d620c0c059fe6702f2207d773f7731ac83",
       "text": [
         "&6Разумные&r инструменты и меч — живое снаряжение. Убийства разумным клинком сразу приносят Spiritus, без предварительной метки кинжалом.",
         "",
         "Они получают уровни благодаря воле, которой вы их питаете. Необязательно, но полезно."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.602884068EC40EDB.quest_subtitle": {
       "englishFingerprint": "352b7be25a593596eae30f045b42b11f5ce13776f2b17120161bcbc8090d8995",
@@ -11652,14 +11648,14 @@
       "reason": "Ручной перевод с сохранением типа, структуры, чисел и функциональной разметки."
     },
     "quest.6101AB772B0317F1.quest_desc": {
-      "englishFingerprint": "44210b6ca66fda09498f4ea6d9d490d2d09a219dabdb47c459619e1ed6de69fd",
+      "englishFingerprint": "6fc30c05ef6d6e99ca2ccf344484412a2f731d2559eca792a26574a26caf30ea",
       "text": [
         "Ваша &6Anima&r — невидимая сеть души, хранящая EV для всей витэмантии: печатей, ритуалов и сфер. Когда запас иссякает, некоторые предметы вместо этого расплачиваются вашей плотью.",
         "",
         "Положите сферу в заряженный алтарь, чтобы переводить накопленную кровь в Anima в десять раз быстрее обычного."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.6101AB772B0317F1.quest_subtitle": {
       "englishFingerprint": "a621e6c088b2962746ebfd1f89edb9351fa7603792650b46ce53c1c3e11222f6",
@@ -11723,14 +11719,14 @@
       "untranslatedAuthorFingerprint": "987e58fb462c22e902907bd170c359726fc6a6db25fd0f0f8df9b49fdf2aebba"
     },
     "quest.6171A7D347B9DFF4.quest_desc": {
-      "englishFingerprint": "2f76071001c914eeaae49a0aa3780be75f08b42e1739b2bfbe2b199944f06205",
+      "englishFingerprint": "d3dfcbccb6c3c8f9ad6174e2728d8b35abf26a26b9422a02c067044c5df2db52",
       "text": [
         "&6Ритуальный прорицатель&r показывает нужную схему ритуала и его стоимость, прежде чем вы потратите камни.",
         "",
         "Дешевле, чем гадать наугад. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.6171A7D347B9DFF4.quest_subtitle": {
       "englishFingerprint": "b14020676c06390812ea6278bf8e8a5ddc9fd3622236bda8089c016732374df9",
@@ -11798,13 +11794,13 @@
       "reason": "Название сверено с авторским ru_ru exact Eternal Starlight 0.9.1; исходный цвет сохранён."
     },
     "quest.62341583003C250F.quest_desc": {
-      "englishFingerprint": "58eae3b063727cc150543bed3440c5400e92c5803045aadc9f7ecbc676055371",
+      "englishFingerprint": "3395bc8c7872ffe1dd9fea043a6640a8786fcd1cafac8c8629f3931a5a6c4ff5",
       "text": [
         "В глубинных коридорах бродит &6Daemonium Doloris&r — несущий боль, один из десяти видов этого царства.",
         "Убейте одного, чтобы внести его в реестр. В более глубоких комнатах встречаются более редкие виды."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.62341583003C250F.quest_subtitle": {
       "englishFingerprint": "dbb101015aad63e4a8666546a4f04bbf9d129be218e7e272734ba4cefd3ee0fc",
@@ -11899,14 +11895,14 @@
       "reason": "Ручной перевод текущего EN; сохранены механика, структура и форматирование."
     },
     "quest.62F71D88F1ED68B8.quest_desc": {
-      "englishFingerprint": "a21a2e53ddd7378dad3c17715c962350259ebf19b9e43c2b40e00749573397d3",
+      "englishFingerprint": "77cf546dfbbe9ed824bb62dd9c7a8af57a95b1fc12bb369707b91faeea08950e",
       "text": [
         "В царстве обитают десять видов демониумов, каждый со своим аспектом и нравом: Animaris, Cruoris, Doloris и остальные. Из каждого выпадает своя добыча.",
         "",
         "На странице бестиария указано, что охраняет каждый вид. Необязательный полевой справочник."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.62F71D88F1ED68B8.quest_subtitle": {
       "englishFingerprint": "bf6fd0a9457a13a3b6acf746b9eb5c69a6fc62e9af6ed5afc8baf80967c0ff31",
@@ -11962,13 +11958,13 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.63BEB615CC08733D.quest_desc": {
-      "englishFingerprint": "a356915c3734cdf210d0d75e0750067b1df0745b761a6616a2e4d9a4c6248790",
+      "englishFingerprint": "0c695e64d2c2f5bfdaff6c7d22f9bd7c9e159ad973d644025c6143b5a6ae2813",
       "text": [
         "В глубинных коридорах бродит &6Daemonium Fervidis&r — неистовый, один из десяти видов этого царства.",
         "Убейте одного, чтобы внести его в реестр. В более глубоких комнатах встречаются более редкие виды."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.63BEB615CC08733D.quest_subtitle": {
       "englishFingerprint": "dbb101015aad63e4a8666546a4f04bbf9d129be218e7e272734ba4cefd3ee0fc",
@@ -12129,14 +12125,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.65BD73DA55BCC624.quest_desc": {
-      "englishFingerprint": "466534378d1530603d095dab3d5d6ffffeabe2249d2eae477b108f9b2e7481c0",
+      "englishFingerprint": "863aeb71d3104550cc97595dc9c92aafda55e08f91219c508446c3a7cd1d4091",
       "text": [
         "Neo Vitae посвящён витэмантии — искусству превращать собственную кровь в силу. Эта глава проведёт вас по всему пути, от первого пореза до самого Царства демонов.",
         "",
         "Следуйте по основной линии слева направо. Задания в боковых ветках необязательны: они скорее подарят интересные истории, чем снаряжение."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.65BD73DA55BCC624.quest_subtitle": {
       "englishFingerprint": "647ca649a02a4f33b36dcd34ff6340b390819a34a9f5ef8c9eafd2539796d360",
@@ -12180,13 +12176,13 @@
       "reason": "Переведено вручную; названия модов, технические обозначения и исходное форматирование сохранены."
     },
     "quest.6607F68E3F0B6243.quest_desc": {
-      "englishFingerprint": "901d553afc9a03a543f06d5b002ef33e2ac4212820a46e7485c3f7423c426ed0",
+      "englishFingerprint": "a6e1d77f67fd5b2c3fbdd9760248b972851e636e422b82578d7c89ff1c57d789",
       "text": [
         "В глубинных коридорах бродит &6Daemonium Glaciaris&r — ледяной преследователь, один из десяти видов этого царства.",
         "Убейте одного, чтобы внести его в реестр. В более глубоких комнатах встречаются более редкие виды."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.6607F68E3F0B6243.quest_subtitle": {
       "englishFingerprint": "dbb101015aad63e4a8666546a4f04bbf9d129be218e7e272734ba4cefd3ee0fc",
@@ -12254,14 +12250,14 @@
       "reason": "Название сверено с авторским ru_ru exact Eternal Starlight 0.9.1; исходный цвет сохранён."
     },
     "quest.671F7551CBDF462F.quest_desc": {
-      "englishFingerprint": "481f0c7cd37a108c3e58dcc8a87e35c396e4184827fbe312b5730c62e000ae95",
+      "englishFingerprint": "eb4b2cceebe6ee6fca6b9f5211698aedb603386c220eb34110fa9564da47c6ab",
       "text": [
         "Ритуал III уровня пропускает Преддверие и переносит вас в &lБесконечное царство&r — процедурно создаваемое сердце измерения.",
         "",
         "Чем глубже вы заходите, тем сложнее комнаты: опаснее спаунеры, богаче добыча. Подготовьте снаряжение."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.671F7551CBDF462F.quest_subtitle": {
       "englishFingerprint": "3908fff2bd1e8c4537c2a7efe80a3bd1d724612632cf9222bc5cdf488d3923c5",
@@ -12367,14 +12363,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.678017C531F68528.quest_desc": {
-      "englishFingerprint": "85998c471dcd1eae8dce958fac67f69b57e57312454e402c3f4fdb17ef77b158",
+      "englishFingerprint": "77033ebe707a3bf5698cc2eaba61416d5986320dde6acbbad6f6fe51144b6751",
       "text": [
         "Печати — ваши рабочие инструменты: каждая выполняет одну задачу, питаясь EV из Anima.",
         "",
         "Следующие задания знакомят с их семействами. Все необязательны, все полезны."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.678017C531F68528.quest_subtitle": {
       "englishFingerprint": "4b256df7005e4296e73f4e228baf245ce54345c2b5d2ba928bb9814edb77285e",
@@ -12672,14 +12668,14 @@
       "reason": "Ручной перевод с сохранением типа, структуры, чисел и функциональной разметки."
     },
     "quest.6A866C75EE839078.quest_desc": {
-      "englishFingerprint": "c81056586726cbf50aa5d57efd63c4e8871653b74ec65eab187ef88338ba73dc",
+      "englishFingerprint": "6ca040984c0528b406922023667ca1cdee5c7b744d325992608bd0f4a747447d",
       "text": [
         "Стихийные печати меняют местность и погоду: помогают летать, обращаться с лавой и работать со льдом.",
         "",
         "Каждую создают в алхимическом круге, а питает их запас Anima."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.6A866C75EE839078.quest_subtitle": {
       "englishFingerprint": "fdac72a82fb722e427fcc9aa833b49d56c536d33d8b42d6df691ab034e64c627",
@@ -13257,14 +13253,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.702FC3E5D0D6C31F.quest_desc": {
-      "englishFingerprint": "a9afd421d72fca4da0020894c1da45e55770cfd9a763929aa9e97527fd52e9f1",
+      "englishFingerprint": "48694b710240b487249cf3b83a2ee686ef5274413cb8200745b75c802124095c",
       "text": [
         "&6Божественная сфера&r: &l10,000,000 EV&r — самый вместительный сосуд витэмантии.",
         "",
         "С ней вам по карману любой ритуал на карте."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.702FC3E5D0D6C31F.quest_subtitle": {
       "englishFingerprint": "0462bc5db95535d5eaa11df28ef9632ecb199c89d531e6e661789ba345085a9c",
@@ -13333,14 +13329,14 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.70D2718D54785867.quest_desc": {
-      "englishFingerprint": "780b6ba549e82cfc3ddcdb763c8926a1ad5d1694a13d2812998f786291d1f3a5",
+      "englishFingerprint": "aebe14d7dc5d6f4be25ba3e6eefad9b55e5d9d8f9bd0fb24d3f6132617906402",
       "text": [
         "&6Тигель Spiritus&r сжигает самоцветы и кристаллы, превращая их в &lауру&r — Spiritus, рассеянный в воздухе чанка, где стоит тигель.",
         "",
-        "Загружайте в него заряженные самоцветы или кристаллические осколки."
+        "Загружайте в него заряженные самоцветы, рассыпную эссенцию Spiritus или кристаллические осколки."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.70D2718D54785867.quest_subtitle": {
       "englishFingerprint": "da1d711c99fcf9a3c4d56492db3b957e4ba8e339bfaa0e96eb83c8785acfdad3",
@@ -13523,14 +13519,14 @@
       "reason": "Переведено вручную; названия модов, технические обозначения и исходное форматирование сохранены."
     },
     "quest.71E0D06EA65172CF.quest_desc": {
-      "englishFingerprint": "ea65798829e291fb5d3d53800f4f923ac95a824b750bdd136833f6497e11cc1b",
+      "englishFingerprint": "8aabedebc5be4b28ee3565175b673cd21dd942ecfe6016301de7d602f2fafb62",
       "text": [
         "Алтарь также создаёт &6метательные кинжалы&r — ваше первое дальнобойное оружие и основу получения Spiritus.",
         "",
         "Пометьте враждебное существо раной от кинжала, затем добейте: убийство принесёт частицы &6Spiritus&r. Держите под рукой целую стопку."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.71E0D06EA65172CF.quest_subtitle": {
       "englishFingerprint": "64a2757ed691eb95fd7f7e15fb297aa4e0c28c193b11090aee6f258bc2d9d1a5",
@@ -13673,14 +13669,14 @@
       "reason": "Название сверено с авторским ru_ru exact Eternal Starlight 0.9.1; исходный цвет сохранён."
     },
     "quest.73391A08D7615C77.quest_desc": {
-      "englishFingerprint": "123357af1435ef8a6b976666c15515036ac8bbba5354c5bc89d587c1a7d425d6",
+      "englishFingerprint": "5d72f032bfd18af8845ce537c609044456495d87c78f1f02c32107da214114b1",
       "text": [
         "Поставьте &6Ara Vitae&r на ровную землю и положите на него &lалмаз&r. Без собственного источника энергии алтарь забирает кровь у стоящих рядом и превращает её в &6Essentia Vitae (EV)&r.",
         "",
         "Алмаз превращается в &6сферу новичка&r. Нажмите ею правую кнопку мыши, чтобы привязать её к своей душе."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.73391A08D7615C77.quest_subtitle": {
       "englishFingerprint": "647ca649a02a4f33b36dcd34ff6340b390819a34a9f5ef8c9eafd2539796d360",
@@ -13827,14 +13823,14 @@
       "reason": "Переведено вручную; сохранены смысл, структура, числа, цвета и функциональные макросы. Имена предметов и существ сверены с native RU соответствующих модов, где доступны."
     },
     "quest.759B0D6F8C0CC1EF.quest_desc": {
-      "englishFingerprint": "86f465c71288f6f845a7f17c0c6f79723f75553879d495b6b7d3c296b1741acd",
+      "englishFingerprint": "97fbdb3c8edafb95fe56d6df311a1210ce08078dfd122dfe3803b6c649d661c7",
       "text": [
         "Первое улучшение алтаря — кольцо рун, уложенных в камень вокруг Ara Vitae. На I уровне открываются восемь мест для рун.",
         "",
         "Руны скорости ускоряют все рецепты; руны вместимости увеличивают объём чаши. Точные значения есть на сайте планировщика."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.759B0D6F8C0CC1EF.quest_subtitle": {
       "englishFingerprint": "00dda14fb4e2d7bf4fd931abb91b861212c6441732676d793ae60f7b6646e8a1",
@@ -14036,14 +14032,14 @@
       "reason": "Переведено вручную; структура, количества, цвета и функциональные макросы сохранены. Доступные native RU имена согласованы с игровыми предметами."
     },
     "quest.770A5CCB2B571FD0.quest_desc": {
-      "englishFingerprint": "dc5456726a530e83709aeb51d7b3a36d6ef60e2bd7920b7d0ede5ff0e8d178ca",
+      "englishFingerprint": "4949dce3a3524879544c8b0846fc5d329d1e9143dd17456530a129f788dfded6",
       "text": [
         "Сфера во второй руке подпитывается каждым убийством: &l10 EV за каждую единицу максимального здоровья&r жертвы поступает в собственный резервуар сферы.",
         "",
         "Наполните её в бою, затем положите на алтарь, чтобы переводить запас в Anima со скоростью 10x."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.770A5CCB2B571FD0.quest_subtitle": {
       "englishFingerprint": "9d6bdec427323d853c75ca005b26f8ab3aebd6c91f9397ec7649dabe94b812f4",
@@ -14644,14 +14640,14 @@
       "reason": "Название сверено с авторским ru_ru exact Eternal Starlight 0.9.1; исходный цвет сохранён."
     },
     "quest.7AFEB7A91DC8F413.quest_desc": {
-      "englishFingerprint": "02f09c61da29e2c5984e7ed21ad777bb5b4e5d864aa1cb5b1aa6bb8ad95ecbf4",
+      "englishFingerprint": "c94a8bd29540ceb9cb947a92e6ba2ed8e70e71b8f4019f695dbac66fe1c7a5f3",
       "text": [
         "Создайте &6сферу ученика&r на алтаре I уровня. Вместимость Anima вырастет с 5,000 до &l25,000 EV&r.",
         "",
         "Больше подношений, масштабнее рецепты. Продолжайте наполнять."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.7AFEB7A91DC8F413.quest_subtitle": {
       "englishFingerprint": "4530ed32b00ee2d88b1789b5d04616eb0f0bc7ecb524234f97efc64f9b01ccfb",
@@ -14692,14 +14688,14 @@
       "untranslatedAuthorFingerprint": "1490cb6fa7b5d75fddca70d8895052ae7d9508e44c8f0600501507507a129559"
     },
     "quest.7B293C32824033F9.quest_desc": {
-      "englishFingerprint": "14ceeb12cd64f49802dfd345c70244226f0211192ff2dad31828f3e56d84db67",
+      "englishFingerprint": "9c188754242f17507bb857d3cb0eda404fd00cd0fcc6d7e42337d40ceb798339",
       "text": [
         "&6Crystallarium Maleficum&r выращивает кристаллы Spiritus из необработанных осколков, подпитываемых аурой.",
         "",
         "Эта кристальная ферма поддерживает запас всех пяти аспектов."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.7B293C32824033F9.quest_subtitle": {
       "englishFingerprint": "058f1b837df24d302f91d062b6494c1e04bdab983e127432974603844ad594b2",
@@ -14987,14 +14983,14 @@
       "reason": "Переведено вручную; структура, количества, цвета и функциональные макросы сохранены. Доступные native RU имена согласованы с игровыми предметами."
     },
     "quest.7CF9A68167ADAD1A.quest_desc": {
-      "englishFingerprint": "8dbbe7dfd2ae71a2ca8c9efcb1ae3e06ee90df5bf4cbf16acd1e6a0ab87aaa3b",
+      "englishFingerprint": "1c86d2832db901fe92453639dcc9eb984c639b63cc2c303e70217e3f4221d459",
       "text": [
         "Производительность жертвоприношений растёт благодаря рунам скорости алтаря и вашему бонусу к жертвоприношениям.",
         "",
         "Медленное поступление крови замедляет работу; предыдущие задания по автоматизации помогут это исправить. Необязательно."
       ],
       "decision": "translated",
-      "reason": "Заново сверено с актуальным английским ATM10 8.4; сохранены абзацы, форматирование, количества и технические имена, устаревшие механики 8.3 не перенесены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.7CF9A68167ADAD1A.quest_subtitle": {
       "englishFingerprint": "df1465cbcc100eedec15c559451cc78adbb88e8eea3f5971ca366c11da738a50",
@@ -15321,13 +15317,13 @@
       "reason": "Полный ручной перевод текущего EN; собственные имена модов, аббревиатуры, единицы и функциональная разметка сохранены, где присутствуют."
     },
     "quest.7FEB1850709B6C3B.quest_desc": {
-      "englishFingerprint": "767847a5dc228c40b4c19cc0d320d2c56b68edf84f956694691ae1d15820eb00",
+      "englishFingerprint": "d9b206895dd069ff47c28e2202d39675c6b0c1e024652d8961bf1adaf3f7efe3",
       "text": [
         "В глубинных коридорах бродит &6Daemonium Corrodis&r — разъедающий, один из десяти видов этого царства.",
         "Убейте одного, чтобы внести его в реестр. В более глубоких комнатах встречаются более редкие виды."
       ],
       "decision": "translated",
-      "reason": "Переведено вручную по актуальному английскому ATM10 8.4; структура, количества, форматирование и технические имена сохранены."
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     },
     "quest.7FEB1850709B6C3B.quest_subtitle": {
       "englishFingerprint": "dbb101015aad63e4a8666546a4f04bbf9d129be218e7e272734ba4cefd3ee0fc",
@@ -17640,6 +17636,114 @@
       "text": "Шина экспорта ME ИЛИ интерфейс ME",
       "decision": "translated",
       "reason": "Ручной перевод текущего EN; сохранены механика, структура и форматирование."
+    },
+    "quest.00CD26939D0B4C1A.quest_desc": {
+      "englishFingerprint": "c6170535a0abc091021c0a46aab2888c815c9e023346642b314e868c2a128ca6",
+      "text": [
+        "В этой сборке книга переработки отключена. Сдайте ингредиенты её рецепта, чтобы открыть достижение за переработку и получить исходные награды. Предметы будут израсходованы. Если достижение уже открыто, повторно получить награды за него нельзя. Прогресс задания общий для команды, но каждый игрок забирает награду отдельно."
+      ],
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
+    },
+    "quest.00CD26939D0B4C1A.title": {
+      "englishFingerprint": "f352e91cfbbdd4e9653366ebf36523e47cd982c2dc86d542916cefd9a5aeb028",
+      "text": "Знания мастера переработки",
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
+    },
+    "quest.50150380043F97F9.title": {
+      "englishFingerprint": "718f49ba8a97a7c91c409efa8c1c76e5037bb31e0a16d6298892adcb7b5eeec9",
+      "text": "Улей на полной скорости",
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
+    },
+    "quest.5F8B53354BCA4474.quest_desc": {
+      "englishFingerprint": "c6170535a0abc091021c0a46aab2888c815c9e023346642b314e868c2a128ca6",
+      "text": [
+        "В этой сборке книга переработки отключена. Сдайте ингредиенты её рецепта, чтобы открыть достижение за переработку и получить исходные награды. Предметы будут израсходованы. Если достижение уже открыто, повторно получить награды за него нельзя. Прогресс задания общий для команды, но каждый игрок забирает награду отдельно."
+      ],
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
+    },
+    "quest.5F8B53354BCA4474.title": {
+      "englishFingerprint": "87e595ffa1fe9a968f63a65438aa1d65de2e621f7f9695d46e7293dcf4405276",
+      "text": "Основы переработки",
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
+    },
+    "quest.E6861E48F2134892.quest_desc": {
+      "englishFingerprint": "c6170535a0abc091021c0a46aab2888c815c9e023346642b314e868c2a128ca6",
+      "text": [
+        "В этой сборке книга переработки отключена. Сдайте ингредиенты её рецепта, чтобы открыть достижение за переработку и получить исходные награды. Предметы будут израсходованы. Если достижение уже открыто, повторно получить награды за него нельзя. Прогресс задания общий для команды, но каждый игрок забирает награду отдельно."
+      ],
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
+    },
+    "quest.E6861E48F2134892.title": {
+      "englishFingerprint": "9aa4a557a2f6984b16554b5306bd2bd9cfa3790a19522ab066e386589c13ce23",
+      "text": "Знания переработчика",
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
+    },
+    "reward_table.00E1FAFD0EF07752.title": {
+      "englishFingerprint": "b0ccd2e6fe5a747d08d799647d9ef20fe2b9968a51a994ca12ee3a31bef98c32",
+      "text": "Modern Industrialization — материалы паровой эпохи",
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
+    },
+    "reward_table.0F18B2B15BE4FF2B.title": {
+      "englishFingerprint": "ca0383c374709af372685ef4c2885cfd421c70072512ccb7601673b44e5701f0",
+      "text": "Modern Industrialization — награды паровой эпохи",
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
+    },
+    "reward_table.2B3CE3172F836885.title": {
+      "englishFingerprint": "b770bd604b0ce55d9db6faf856a595267304a3f88cdd06b595ba428de6120724",
+      "text": "Modern Industrialization — компоненты финального этапа",
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
+    },
+    "reward_table.3602F483568B92BA.title": {
+      "englishFingerprint": "4c8e9c1a7a5f40efbbdb46ef8dd234ecfabeeb2af71f06d1f8ba3ea7335a85da",
+      "text": "Общие награды — разное",
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
+    },
+    "reward_table.38EA3D35FF94DD47.title": {
+      "englishFingerprint": "142daae548750489ed398817bfa60fc2b7bc64efb56fe910b6b9341cb1a0973e",
+      "text": "Modern Industrialization — базовые электрические компоненты",
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
+    },
+    "reward_table.3EFA2A65D70FADCC.title": {
+      "englishFingerprint": "11f5852e956b1e6fd66a4f4b79b4c13cefbc1c339d00034f1326b4eca04c676f",
+      "text": "Oritech — улучшения машин",
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
+    },
+    "reward_table.5F919CCD30D9E7F6.title": {
+      "englishFingerprint": "06a671882ea4c900a7cac7f3faff05f0bd39bdf4cd57a2ea9d713dd5d3a7019e",
+      "text": "Modern Industrialization — продвинутые электрические компоненты",
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
+    },
+    "reward_table.639509C7B28C90DF.title": {
+      "englishFingerprint": "7bea2b85c2ccd67fbfa2b8a55fe4b9142263e373a957de302a9159254cb9fda8",
+      "text": "Старые задания — легендарные награды",
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
+    },
+    "reward_table.677C7D01E9C0064B.title": {
+      "englishFingerprint": "3fb56417f1f13bc6b9db8c652b268f844afd992723664e9e2fec9acef099d329",
+      "text": "Modern Industrialization — цифровые компоненты",
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
+    },
+    "reward_table.74447919FD89521E.title": {
+      "englishFingerprint": "6f34e21754d8fb6c2fb0b0221acb03feb5856a43fa2d9ef8f74a3dea304dc772",
+      "text": "Modern Industrialization — материалы турбоуровня",
+      "decision": "translated",
+      "reason": "Reviewed Russian FTB quest text for ATM 10 8.8"
     }
   }
 }

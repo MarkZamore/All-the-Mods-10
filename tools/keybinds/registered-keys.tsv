@@ -570,3 +570,10 @@ tombstone.message.config	tombstone	IN_GAME	native-options-8.4		key.keyboard.unkn
 tombstone.message.knowledge_of_death	tombstone	IN_GAME	native-options-8.4		key.keyboard.unknown	options	Knowledge of Death	Знания о смерти
 Включить полёт в костюме	ad_astra	UNIVERSAL	bytecode+locale_alias	key.keyboard.v	key.keyboard.v	jar	Toggle Suit Flight	Включить полёт в костюме
 Открыть радио	ad_astra	UNIVERSAL	bytecode+locale_alias	key.keyboard.r	key.keyboard.r	jar	Open radio	Открыть радио
+key.ftbfiltersystem.get_or_filter_hotbar	ftbfiltersystem	UNIVERSAL	assumed		key.keyboard.keypad.add	options		
+key.ftbfiltersystem.get_or_filter_inv	ftbfiltersystem	UNIVERSAL	assumed		key.keyboard.keypad.add:SHIFT	options		
+key.incontrol.debug_mob	incontrol	IN_GAME	bytecode		key.keyboard.i	options	Debug mob spawn	
+key.journeymap.hold_entity_names	journeymap	UNIVERSAL	assumed		key.keyboard.tab	options	Show Entity Names (Hold)	Show Entity Names (Hold)
+key.journeymap.minimap_hold	journeymap	UNIVERSAL	assumed		key.keyboard.unknown	options	Show MiniMap (Hold)	Show MiniMap (Hold)
+key.logisticsnetworks.toggle_worn_wrench	logisticsnetworks	IN_GAME	bytecode		key.keyboard.k	options	Toggle Worn Wrench	
+rechiseled.keys.open_chisel	rechiseled	UNIVERSAL	assumed		key.keyboard.n	options	Open Chisel	

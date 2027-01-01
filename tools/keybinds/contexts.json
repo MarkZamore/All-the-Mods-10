@@ -2282,5 +2282,33 @@
   "Открыть радио": {
     "context": "UNIVERSAL",
     "source": "bytecode+locale_alias"
+  },
+  "key.ftbfiltersystem.get_or_filter_hotbar": {
+    "context": "UNIVERSAL",
+    "source": "assumed"
+  },
+  "key.ftbfiltersystem.get_or_filter_inv": {
+    "context": "UNIVERSAL",
+    "source": "assumed"
+  },
+  "key.incontrol.debug_mob": {
+    "context": "IN_GAME",
+    "source": "bytecode"
+  },
+  "key.journeymap.hold_entity_names": {
+    "context": "UNIVERSAL",
+    "source": "assumed"
+  },
+  "key.journeymap.minimap_hold": {
+    "context": "UNIVERSAL",
+    "source": "assumed"
+  },
+  "key.logisticsnetworks.toggle_worn_wrench": {
+    "context": "IN_GAME",
+    "source": "bytecode"
+  },
+  "rechiseled.keys.open_chisel": {
+    "context": "UNIVERSAL",
+    "source": "assumed"
   }
 }

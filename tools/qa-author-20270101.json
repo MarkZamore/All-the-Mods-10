@@ -1,0 +1,183 @@
+{
+  "date": "2027-01-01",
+  "baseline": "2a1ad92efcef4b0ce90743005ec83f5125f380ac",
+  "authorArchiveSha256": "3127cb3e9341358438dd8702f3a5487fe99a4194789484d3a43c35949e8483e9",
+  "test": "Forge118SteamQaAgent, Java 21, isolated Steam account session, native world and pause buttons",
+  "twoAccounts": "NOT RUN",
+  "personalWorlds": "NOT USED",
+  "capturedPresetActions": 578,
+  "controlsSha256": "504a691e56769cc92c4460a7d452f95c3d6571c0957e2778ec1e5fa457d1f102",
+  "scenarios": {
+    "Old": {
+      "world_saved": {
+        "kind": "world_saved",
+        "utc": "2027-01-01T11:44:24.054372300Z",
+        "levelDatBytes": 77252,
+        "levelDatSha256": "15437e6cfb173da98a058f98a1d62db87a9a54613185f1894e9f8d51ce4eabc2"
+      },
+      "world_created": {
+        "kind": "world_created",
+        "utc": "2027-01-01T11:43:30.847609300Z",
+        "commands": false,
+        "gameMode": "SURVIVAL"
+      },
+      "complete": {
+        "kind": "complete",
+        "utc": "2027-01-01T11:44:24.055371300Z",
+        "nativeSteamHost": "NOT RUN",
+        "guestConnection": "NOT RUN"
+      },
+      "native_world_preset": {
+        "kind": "native_world_preset",
+        "utc": "2027-01-01T11:42:57.651211900Z",
+        "authorDefaultVerified": false,
+        "nativeButtonCallback": true,
+        "defaultPreset": "minecraft:normal",
+        "selectedPreset": "minecraft:normal"
+      },
+      "loadedIds": 533,
+      "exitCode": 0
+    },
+    "Upgrade": {
+      "world_saved": {
+        "kind": "world_saved",
+        "utc": "2027-01-01T11:53:43.200314600Z",
+        "levelDatBytes": 19534,
+        "levelDatSha256": "0c0b96a8d3baad1eaadcca105cf431f1e8ead32d12e7feb4b00d9ed24b1ee07b"
+      },
+      "world_reopened": {
+        "kind": "world_reopened",
+        "utc": "2027-01-01T11:52:38.260669200Z",
+        "gameMode": "SURVIVAL",
+        "commands": false
+      },
+      "published": {
+        "kind": "published",
+        "utc": "2027-01-01T11:53:36.917436800Z",
+        "nativeListener": true,
+        "settingsClosedOnPublication": true
+      },
+      "complete": {
+        "kind": "complete",
+        "utc": "2027-01-01T11:53:43.201369600Z",
+        "nativeSteamHost": "PASS",
+        "guestConnection": "NOT RUN"
+      },
+      "steam_lobby_metadata": {
+        "kind": "steam_lobby_metadata",
+        "utc": "2027-01-01T11:53:42.126953500Z",
+        "secondAccountDiscovery": "NOT RUN",
+        "matchesLauncherPlayer": true,
+        "actualSteamLobby": true,
+        "displayFlag": true,
+        "matchesWorldName": true
+      },
+      "pause_after_publish": {
+        "kind": "pause_after_publish",
+        "utc": "2027-01-01T11:53:42.112190900Z",
+        "reports": true,
+        "shareToLanGone": true,
+        "worldSettingsOrCheats": false
+      },
+      "loadedIds": 533,
+      "exitCode": 0
+    },
+    "Fresh": {
+      "world_saved": {
+        "kind": "world_saved",
+        "utc": "2027-01-01T11:58:40.849361900Z",
+        "levelDatSha256": "86592baf4a7c2ab8910b1971b788bc89b50092cfb0a1ab69a930b1b55f78b502",
+        "levelDatBytes": 19198
+      },
+      "world_created": {
+        "kind": "world_created",
+        "utc": "2027-01-01T11:57:36.313882200Z",
+        "commands": false,
+        "gameMode": "SURVIVAL"
+      },
+      "published": {
+        "kind": "published",
+        "utc": "2027-01-01T11:58:36.076791800Z",
+        "settingsClosedOnPublication": true,
+        "nativeListener": true
+      },
+      "complete": {
+        "kind": "complete",
+        "utc": "2027-01-01T11:58:40.850377100Z",
+        "guestConnection": "NOT RUN",
+        "nativeSteamHost": "PASS"
+      },
+      "steam_lobby_metadata": {
+        "kind": "steam_lobby_metadata",
+        "utc": "2027-01-01T11:58:39.023378400Z",
+        "secondAccountDiscovery": "NOT RUN",
+        "matchesWorldName": true,
+        "displayFlag": true,
+        "actualSteamLobby": true,
+        "matchesLauncherPlayer": true
+      },
+      "native_world_preset": {
+        "kind": "native_world_preset",
+        "utc": "2027-01-01T11:57:08.784168300Z",
+        "authorDefaultVerified": false,
+        "nativeButtonCallback": true,
+        "defaultPreset": "minecraft:normal",
+        "selectedPreset": "minecraft:normal"
+      },
+      "pause_after_publish": {
+        "kind": "pause_after_publish",
+        "utc": "2027-01-01T11:58:39.000419800Z",
+        "reports": true,
+        "shareToLanGone": true,
+        "worldSettingsOrCheats": false
+      },
+      "loadedIds": 533,
+      "exitCode": 0
+    },
+    "Resaved": {
+      "world_saved": {
+        "kind": "world_saved",
+        "utc": "2027-01-01T12:04:52.274518500Z",
+        "levelDatSha256": "f4e1cf851dc49991e027a3dcd80d03f9f9ee2a3740b47d8e9584bc052f76ced0",
+        "levelDatBytes": 19570
+      },
+      "world_reopened": {
+        "kind": "world_reopened",
+        "utc": "2027-01-01T12:03:49.550840600Z",
+        "gameMode": "SURVIVAL",
+        "commands": false
+      },
+      "published": {
+        "kind": "published",
+        "utc": "2027-01-01T12:04:45.805790700Z",
+        "settingsClosedOnPublication": true,
+        "nativeListener": true
+      },
+      "complete": {
+        "kind": "complete",
+        "utc": "2027-01-01T12:04:52.274518500Z",
+        "nativeSteamHost": "PASS",
+        "guestConnection": "NOT RUN"
+      },
+      "steam_lobby_metadata": {
+        "kind": "steam_lobby_metadata",
+        "utc": "2027-01-01T12:04:47.084775100Z",
+        "matchesLauncherPlayer": true,
+        "secondAccountDiscovery": "NOT RUN",
+        "matchesWorldName": true,
+        "displayFlag": true,
+        "actualSteamLobby": true
+      },
+      "pause_after_publish": {
+        "kind": "pause_after_publish",
+        "utc": "2027-01-01T12:04:47.063874Z",
+        "reports": true,
+        "shareToLanGone": true,
+        "worldSettingsOrCheats": false
+      },
+      "loadedIds": 533,
+      "exitCode": 0
+    }
+  },
+  "notes": "Local host only. Pack settings and old world data used for QA are isolated. No promise that every quest or item persists. Eternal Starlight reported missing river_value while reading old dimension data. Old save opened, saved, reopened and saved again in the Overworld. Other dimensions and terrain continuity not verified. Seven new controls unbound, four additional locale aliases. Euphoria 1.11.7 Sodium popup logging disabled, install confirmed in log."
+}

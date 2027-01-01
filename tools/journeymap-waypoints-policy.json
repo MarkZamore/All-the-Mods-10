@@ -5,7 +5,7 @@
     "minecraftVersion": "1.21.1",
     "loader": {
       "type": "neoforge",
-      "version": "21.1.265"
+      "version": "21.1.268"
     }
   },
   "script": {
@@ -17,9 +17,9 @@
   "nativeModules": [
     {
       "modId": "journeymap",
-      "path": "mods/journeymap-neoforge-1.21.1-6.0.9.jar",
-      "sizeBytes": 4320499,
-      "sha256": "9bd7734542233d5281750572f17a9258449e826650c081e9a67dc426262c2fde"
+      "path": "mods/journeymap-neoforge-1.21.1-6.0.11.jar",
+      "sizeBytes": 4343288,
+      "sha256": "4dcafef3a117c7d6a2580e4f9e774241b6a6ba83ec814b1aac3a52130b669eb2"
     },
     {
       "modId": "kubejs",
@@ -55,5 +55,5 @@
     "No real Minecraft startup, NeoForge event-bus delivery, rendering or world visibility acceptance is claimed by the artifact-only native tests.",
     "This is rollback/process-interruption recovery, not a hardware/power-loss fsync guarantee."
   ],
-  "nativePublicApiProofSha256": "73d64ffcbad2e3dcb7b8a857181b23b2ce3777282251cb8661faac2c78a68354"
+  "nativePublicApiProofSha256": "c6445bdcac2846c596eba54876e971634a3b206981a3edf73af4bbb9d577b962"
 }

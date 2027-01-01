@@ -2,6 +2,10 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.tags('block', allthemods => {
+  // Runic Enchantment Printer
+  allthemods.add('minecraft:mineable/pickaxe', 'modern_industrialization:runic_enchantment_printer')
+  allthemods.add('minecraft:needs_stone_tool', 'modern_industrialization:runic_enchantment_printer')
+
   // Waystones
   allthemods.add('ftbchunks:interact_whitelist', ['@waystones'])
 
@@ -24,6 +28,9 @@ ServerEvents.tags('block', allthemods => {
   allthemods.add('entangled:invalid_targets',
     ['@ae2', '@advancedae', '@extendedae', '@megacells', '@appflux', '@appmek']
   )
+
+  // EnviroTech
+  allthemods.add('c:tick_acceleration_disallowed', '@envirotech')
 
   // Just Dire Things
   allthemods.add('justdirethings:lawnmowerable', '#c:grass')
@@ -129,7 +136,8 @@ ServerEvents.tags('item', allthemods => {
     "modern_industrialization:auto_forge",
     "modern_industrialization:star_altar",
     "modern_industrialization:runic_crucible",
-    "modern_industrialization:runic_enchanter"
+    "modern_industrialization:runic_enchanter",
+	"modern_industrialization:auto_enchanting_apparatus"
   ])
   
   // Trial Vault Repeatability for Iron's Spellbooks Boss Keys
@@ -196,7 +204,13 @@ ServerEvents.tags('entity_type', allthemods => {
     "the_bumblezone:bee_queen"
   ])
   
-  allthemods.add('ars_nouveau:jar_blacklist', "the_bumblezone:bee_queen")
+  // Prevent dragon capture hangs (ATM-10#4575).
+  allthemods.add('ars_nouveau:jar_blacklist', [
+    "the_bumblezone:bee_queen",
+    "iceandfire:fire_dragon",
+    "iceandfire:ice_dragon",
+    "iceandfire:lightning_dragon"
+  ])
   allthemods.add('apothic_spawners:blacklisted_from_spawners', '#allthemods:jank_blacklist')
   allthemods.add('enderio:soul_vial_blacklist', '#allthemods:jank_blacklist')
   allthemods.add('industrialforegoing:mob_duplicator_blacklist', '#allthemods:jank_blacklist')
@@ -370,6 +384,10 @@ ServerEvents.tags('item', allthemods => {
 })
 
 ServerEvents.tags('block', allthemods => {
+  // Automatic Enchanting Apparatus mining tags
+  allthemods.add('minecraft:mineable/pickaxe', 'modern_industrialization:auto_enchanting_apparatus')
+  allthemods.add('minecraft:needs_stone_tool', 'modern_industrialization:auto_enchanting_apparatus')
+  
   // Fix dyenamicandfriends
 
   allthemods.remove('c:pumpkins', [

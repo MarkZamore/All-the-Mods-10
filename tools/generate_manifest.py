@@ -289,6 +289,7 @@ def generate(pack: Path, out: Path, revision: str) -> None:
         # installed pack by that number and an unweighed one by this,
         # and the estimate moved by up to 3 GB when only one existed.
         "modCount": count_loaded_mods(pack, shipped),
+        **({"requiredLauncherFeatures": ["preserve-steam-world-settings-v1"]} if portable.get("preserveWorldSettingsOnShare") else {}),
         "loader": portable.get("loader"),
         **({"clientJar": client_jar} if client_jar else {}),
         "files": [

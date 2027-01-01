@@ -450,6 +450,22 @@
       "originalAuthorPresent": false,
       "originalAuthorValue": null
     },
+    "quest.00CD26939D0B4C1A.quest_desc": {
+      "englishFingerprint": "c6170535a0abc091021c0a46aab2888c815c9e023346642b314e868c2a128ca6",
+      "generatedFingerprint": "23117d28e99f253ce72c664b720046ccf37047a14a72e75f8401bb1ebec6f8fe",
+      "generatedValue": [
+        "В этой сборке книга переработки отключена. Сдайте ингредиенты её рецепта, чтобы открыть достижение за переработку и получить исходные награды. Предметы будут израсходованы. Если достижение уже открыто, повторно получить награды за него нельзя. Прогресс задания общий для команды, но каждый игрок забирает награду отдельно."
+      ],
+      "originalAuthorPresent": false,
+      "originalAuthorValue": null
+    },
+    "quest.00CD26939D0B4C1A.title": {
+      "englishFingerprint": "f352e91cfbbdd4e9653366ebf36523e47cd982c2dc86d542916cefd9a5aeb028",
+      "generatedFingerprint": "77f6cccc771e8f29887aca68bf9c68f5156f1aaf7056262cfef0b596b3054757",
+      "generatedValue": "Знания мастера переработки",
+      "originalAuthorPresent": false,
+      "originalAuthorValue": null
+    },
     "quest.00D80AA4CDD8335C.quest_desc": {
       "englishFingerprint": "57f70cc02be7225805898f0e63e2b9df4365fb5460ff44c88365109d268d9bd4",
       "generatedFingerprint": "9c1502a3855862d87212834dd74712c1676173a241c5f6d73a4aecc2c189326a",
@@ -674,7 +690,7 @@
       "originalAuthorValue": null
     },
     "quest.02B5E57E9E803F78.quest_desc": {
-      "englishFingerprint": "b4e70cc474218c3197e9ddbb4ea98c91731dc442009f0086776f0defba54b78a",
+      "englishFingerprint": "abd8b54b0d329c4f81b75affb887ea031472dc312ef67419264dfdea8bccb2b5",
       "generatedFingerprint": "53af6ec015a48267379b9c81c07fe6d3dd13f27803ac3ca421e8702a2d8d7d28",
       "generatedValue": [
         "Разумная броня облегает тело и учится. Она получает уровни, как инструменты.",
@@ -715,7 +731,7 @@
       "originalAuthorValue": null
     },
     "quest.02DF776F9A4C9CB1.quest_desc": {
-      "englishFingerprint": "d3e8d72fc478017867b7e13c914ca9a000771714b236ac25154accc9d9a7b5f5",
+      "englishFingerprint": "384fe18e4a32ef6e288af6b66e892eae10d6e01a656a7a2510c07f575ca0c5a2",
       "generatedFingerprint": "bb86fbb30ee376a7f458d468885c83c50d32280b5fc0cc689aea19d3fa03455a",
       "generatedValue": [
         "В глубинных коридорах бродит &6Daemonium Pestis&r — разносчик чумы, один из десяти видов этого царства.",
@@ -1357,7 +1373,7 @@
       "originalAuthorValue": null
     },
     "quest.07C69759A6163F2D.quest_desc": {
-      "englishFingerprint": "b3a0cb884486b046d59f4e78ab4a89a1aeae649202112a2eba35608a2178b753",
+      "englishFingerprint": "73fb86b16182ff61cc127c19e7f03629ea64ed7a8afe38a198d623b0c89951fb",
       "generatedFingerprint": "32e4f983f998abffe378d30649dd234d3762cdc8b2cfa4bcfe06c8de7ed81510",
       "generatedValue": [
         "Ритуальные камни стихий — воздуха, земли, огня и Deus — располагаются вокруг &6главного ритуального камня&r. Схема определяет эффект.",
@@ -1602,7 +1618,7 @@
       "originalAuthorValue": null
     },
     "quest.09DEA44456CD5010.quest_desc": {
-      "englishFingerprint": "aa2872ad31d5eb0ab3687fa88795b42fa8628c476705753765ed3ee350323971",
+      "englishFingerprint": "c629b1b815fc2d92d6ff0f8faa9650bf01f086174158d331617cb8307305e064",
       "generatedFingerprint": "f68001df37715fc69a7339d29b3ea64a4910a95fe2292aa2b703d69e0ec3576a",
       "generatedValue": [
         "Ритуал II уровня &6Прорыв границы демонического царства&r прорезает завесу и оставляет &lстолб инверсии&r. Коснитесь его, чтобы перейти.",
@@ -1676,7 +1692,7 @@
       "originalAuthorValue": "Beech + Luck"
     },
     "quest.0ACA535425EA6A81.quest_desc": {
-      "englishFingerprint": "a6af6905e9defda196d38415a69e03ca13d767640ec0621e6f0004a090c1ece6",
+      "englishFingerprint": "2ac75883bdd755ef73ca039b09a67d5dccf16a1c841e35c4c486f27789fb24a4",
       "generatedFingerprint": "caa07d8fd6ef912f3e7bff4e6e13ad545be02fb1edce8b72c7758c5e1c4f30b5",
       "generatedValue": [
         "Для запуска каждого ритуала нужен &6кристалл активации&r: слабый — для простых обрядов, пробуждённый и божественный — для могущественных ритуалов с камнями Deus.",
@@ -1803,7 +1819,7 @@
       "originalAuthorValue": null
     },
     "quest.0BA0AA8A6F07D383.quest_desc": {
-      "englishFingerprint": "1b892a7686ebdf82f804fff16b52b93d8599b4021414d2010f90c9eba4417aac",
+      "englishFingerprint": "91ef4054b31c7e3b1a94f97e69ecaac4085bd894a13cc150e6ba2f26a249c1c8",
       "generatedFingerprint": "a1cc3db9697ae0d5c9ad639ca9fb9b3bcc37ef43586ec471fc25b548e8a85843",
       "generatedValue": [
         "Создайте &6магический инструмент писца&r на Tabula Vitae или алтаре. Он рисует круги, из которых складываются алхимические схемы.",
@@ -2120,7 +2136,7 @@
       "originalAuthorValue": null
     },
     "quest.0E3971A4FB822ED0.quest_desc": {
-      "englishFingerprint": "80bf3946dc944fb430901f4591f4c64b298129f9e76aa8a32ea06bdd9b7c4b4f",
+      "englishFingerprint": "110e80daa8c9f4483b92d0bc08da795c762c33c4c56d5f9a647c4f8c82e1177e",
       "generatedFingerprint": "7264914c466d494bf0f6e906b586aff327dd2e5bdbc804b7699312d5b7b55d7b",
       "generatedValue": [
         "Алтарь возведён, сферы привязаны, аура гудит, царство покорено: у вас есть все инструменты витэмантии.",
@@ -2468,7 +2484,7 @@
       "originalAuthorValue": null
     },
     "quest.11721D2D8F03C20F.quest_desc": {
-      "englishFingerprint": "a4e4647ba86cb269c80be113a8835cde381d8aed7b27927f43f80d1c854b2060",
+      "englishFingerprint": "8b7fa4b5deaf6d1a01d8110de8af6f2a80419ac494fda4b53741afd7b8c86c84",
       "generatedFingerprint": "4f8dc5ae5073e26721a00617cde68eec93bcdf1e07bea57020675db0233c807e",
       "generatedValue": [
         "&6Крошечный самоцвет Spiritus&r вмещает 64 Spiritus и поглощает свободные частицы, выпавшие поблизости.",
@@ -2546,7 +2562,7 @@
       "originalAuthorValue": "Balsa + Silver Lime"
     },
     "quest.11F6669733F1420B.quest_desc": {
-      "englishFingerprint": "384a792f69e05a49906fb34a966730d6a766547cb04adb2e87ac397f8a53e318",
+      "englishFingerprint": "4017c310cbb0b1b905322368304fd4332be11b15259b311c84a47b1182c8f41f",
       "generatedFingerprint": "10e300178079ae4b7e3a187d5086288b3e64a00265c48d0ee853c0c94efd2f9f",
       "generatedValue": [
         "&6Сфера мага&r вмещает &l1,000,000 EV&r в Anima — семизначный запас.",
@@ -3070,7 +3086,7 @@
       "originalAuthorValue": null
     },
     "quest.16F8403D1836717A.quest_desc": {
-      "englishFingerprint": "3d0804b250ac3da324da3b6e12cf6ba3bcaeddbadbe29335c0ea48a7ad84b083",
+      "englishFingerprint": "4dcc3442dc7065b721861388ef50397bba415416f365e5c9d11a3abf5a923b1e",
       "generatedFingerprint": "b1cab0ddcdea1bf5359876843f2dd859d212cc51719adae794d44b209fd0ab85",
       "generatedValue": [
         "Возьмите любую сферу во &lвторую руку&r и нажмите кнопку использования: перед вами появится кристальный щит, поглощающий дальние атаки — стрелы, трезубцы и огненные шары.",
@@ -3316,7 +3332,7 @@
       "originalAuthorValue": null
     },
     "quest.18CD5EBD9682E855.quest_desc": {
-      "englishFingerprint": "52b558ddce5c1f6123cae649b72d99605c04987e0c5430446ae9d6671788bdea",
+      "englishFingerprint": "0f0243ba97a0bde3fbbb8c37018fc7c8208980da915652eca4cbdd8145375ae9",
       "generatedFingerprint": "a1258c2385da11d541cd0b6b8ed43876d443c08d9e1222506b8f50dad20c5f9f",
       "generatedValue": [
         "Руны IV уровня серьёзно меняют показатели: скорость IV, вместимость IV, множители жертвоприношений.",
@@ -3433,7 +3449,7 @@
       "originalAuthorValue": null
     },
     "quest.19891A8F26FBAB0A.quest_desc": {
-      "englishFingerprint": "f703ae87749863221046545f3b872d25295e944509c206784faf7d5459273fd1",
+      "englishFingerprint": "972039591404a7ef0030c615f5a2e4b2a5175f1742626b314ab9228bc66c7417",
       "generatedFingerprint": "60a6f8887f3f43f2a6aa4358f89dd823b1781035e582fcc0a39c7bd71c66e644",
       "generatedValue": [
         "&6Печать прорицания&r раскрывает все данные об алтаре и Anima: уровень заполнения, текущую работу и недостающие ресурсы.",
@@ -3654,7 +3670,7 @@
       "originalAuthorValue": null
     },
     "quest.1B6642BBDAEB2BD5.quest_desc": {
-      "englishFingerprint": "feb091d54d53e7a706a1d9b2a602bdd97d38fb5d353b0337e60babdcc452e27b",
+      "englishFingerprint": "2ed6f627f94e03a4d7bf6b1f10bf8d961b30c43bf2b746db8529e8b586393154",
       "generatedFingerprint": "f3434a0e2e4a0763236a85a6e9beca673f93282c6b5be46014bcbef661c8e688",
       "generatedValue": [
         "&6Сфера волшебника&r повышает предел до &l150,000 EV&r. Дальше ритуалы и работа атанора быстро станут дорогими.",
@@ -3752,7 +3768,7 @@
       "originalAuthorValue": null
     },
     "quest.1BBABB2106D321A4.quest_desc": {
-      "englishFingerprint": "106108e3b8eab0204cdc7423e85999d7ac7206c99ba79c2f210cc016a14c65d9",
+      "englishFingerprint": "de24e701f021b962be7f7f54976fe495483cc1d864f63597d7f370fedba07851",
       "generatedFingerprint": "9bedbb83fcb63806aa16868e2d32991af9e3ab02a6083d7fbc2c7f5eaefbf29d",
       "generatedValue": [
         "Поставьте сферу в &6узел наполнения сферы&r рядом с алтарём, и сеть будет непрерывно пополнять Anima.",
@@ -3821,7 +3837,7 @@
       "originalAuthorValue": null
     },
     "quest.1C43D98AB4E51F15.quest_desc": {
-      "englishFingerprint": "ce7e93b24017b0fd0562c6541eae63227c1788fa6378ce73b0fe73b7dfeb0b8e",
+      "englishFingerprint": "3a07a24ef3d22fcd1231da5b0cf83df684faf0f49a74043311ca4e25c9d8f4de",
       "generatedFingerprint": "e9fe2a8cbfb2ac2889d4ee145ac1760c5d97b079dd5ec5099d98f3ed95479323",
       "generatedValue": [
         "&6Алтарь благовоний&r стоит в саду из блоков умиротворения. Он дарует &6благословенное жертвоприношение&r — большой бонус к подношениям собственной крови.",
@@ -3869,7 +3885,7 @@
       "originalAuthorValue": null
     },
     "quest.1CBBEFE4A84ABA45.quest_desc": {
-      "englishFingerprint": "e9b82a8c08bcc221a6ecc98deff7aecf6997ca8613e2220c235feae6fecf10e4",
+      "englishFingerprint": "a7bcb899a98ea5ff2e3d1756fe3abcd605fd1e47b32e7480e174a71700895365",
       "generatedFingerprint": "4deaee3b956bab34c5f64f0f32bad2feb5a79933462af01b4c612e192a13f6c5",
       "generatedValue": [
         "&6Проводник Spiritus&r проверяет пространство на 16 блоков по четырём сторонам света и перекачивает ауру туда, где её меньше, выравнивая уровень и никогда не опустошая источник полностью.",
@@ -4164,7 +4180,7 @@
       "originalAuthorValue": null
     },
     "quest.1F7ACF813D8804A6.quest_desc": {
-      "englishFingerprint": "5d161f03f45ebc46cbe356d57d6dc4bac4bf52576332a9bfc8d12f08dd4eb952",
+      "englishFingerprint": "9b6a09c7067d4dafe175dbe54f1f8aa09a16b3d59bb139a786754a2bc3084cf1",
       "generatedFingerprint": "a96256077f21666b13a9d71fb1fa521fe59d78dbbc86bb585587e4c6c9978519",
       "generatedValue": [
         "В &6алхимический круг&r бросают два подношения. Одни сочетания создают предметы, другие вызывают эффекты прямо на месте.",
@@ -4506,10 +4522,10 @@
       "originalAuthorValue": "Rosewood + Teak"
     },
     "quest.22CB17C102BB6773.quest_desc": {
-      "englishFingerprint": "336e0679446cd95eac6256231bc03eb8b570bda77866b211663658b2679a5d75",
-      "generatedFingerprint": "395930c93522fde1b50b4347af019e031331cd44329ed87a16c6d0834439685c",
+      "englishFingerprint": "1f8c70e867324993cbaa8c0ac1ea5216a2850153c1f57d0ed858022e64cdb4b0",
+      "generatedFingerprint": "a6606afa62f0282ee815bef43d493beecdeb81a9e6d69df21d874126c0dd1812",
       "generatedValue": [
-        "Дома переработайте плоды тау в насыщенный тау и масло тау: они питают сад благовоний.",
+        "Дома можно переработать слабый тау в сильный и отжать масло тау для сада благовоний.",
         "",
         "Масло также служит реагентом для улучшенных флаконов."
       ],
@@ -4545,7 +4561,7 @@
       "originalAuthorValue": null
     },
     "quest.22D7D3FBACEBE7FB.quest_desc": {
-      "englishFingerprint": "27b1c6cc194ca50573994cded0500bb47653629c55803ced1259edb74bacad70",
+      "englishFingerprint": "8320321818c62b591faad90ed5cacad82058f9e08016ede9ac11c4939ffdca52",
       "generatedFingerprint": "3db25908a18bed14b71e94e3bce35596b095cc72df7fd832dd9cdc761f05b8c1",
       "generatedValue": [
         "Печати &6некромантии&r поднимают кадавров, скелетов и зимогоров, которые сражаются за вас, пока вы их не распустите.",
@@ -4579,7 +4595,7 @@
       "originalAuthorValue": null
     },
     "quest.2355A35C8F4C6A30.quest_desc": {
-      "englishFingerprint": "0abf747ae0122aac3991fe3360c666396104adf5f0361007ec8101fc121e093c",
+      "englishFingerprint": "dd66721dc627e389c59a4c94d2d3e5c9938068cdd40763939c2b4784f93b4496",
       "generatedFingerprint": "30f5ba3c559379a8a9a9e724877b0aef1cc3a771532333876cb1ab931cfad8fa",
       "generatedValue": [
         "Третье кольцо открывает более высокие уровни рун и связанные с ними рецепты.",
@@ -4692,7 +4708,7 @@
       "originalAuthorValue": null
     },
     "quest.24C0619EB4A13CA3.quest_desc": {
-      "englishFingerprint": "794db07f93f16d76b05effe78d7d8f8f3409988d41c00ecc0f3639e0228be1e5",
+      "englishFingerprint": "cc4fe68b39228e648168f6116ba5542fdd9fab591e29f42d2eb52050af630093",
       "generatedFingerprint": "588f9da8c3a3ee631baddd84526acd641e2b5b915b9b0b0520470f02d3630c06",
       "generatedValue": [
         "&6Узлы маршрутизации&r отмечают входы и выходы, каналы проводят поток, а &6главный узел маршрутизации&r управляет передачами.",
@@ -5038,7 +5054,7 @@
       "originalAuthorValue": null
     },
     "quest.2774F4E92DC99642.quest_desc": {
-      "englishFingerprint": "f51bbf6091c48ba5fd5b53c9d388c5eae3421e8c3d231f734ec277b3db82e630",
+      "englishFingerprint": "3df57a9fcc71f353b097e6a94a1d242934015af88d69518f9a36d2f29f5a1e33",
       "generatedFingerprint": "13291540a0758b0ac05c89696887304b8f13a59d18a95e18d3bbb8d23b85f4e7",
       "generatedValue": [
         "Благословенное жертвоприношение значительно усиливает каждое подношение правой кнопкой мыши, а затем вызывает &lистощение души&r — временный эффект, ослабляющий следующие подношения.",
@@ -5272,7 +5288,7 @@
       "originalAuthorValue": "Black Cherry + Cacao"
     },
     "quest.298458E916F65407.quest_desc": {
-      "englishFingerprint": "69a8ac533df74ec5ba7c4c127c0da2043d74c63a1899f5fca921149d8f29e03f",
+      "englishFingerprint": "9b636f89c8a7859aad27d9d719ca0a6124323dc8bbb556fc285d7683609366f5",
       "generatedFingerprint": "47de75f0f12fcf770b00f20702b7ab8d7b2f873b78de4b7cfdce4b0b76560eb7",
       "generatedValue": [
         "Аура &lпривязана к чанкам&r: сожжённый Spiritus наполняет только свой чанк, максимум до 100 на аспект.",
@@ -5334,7 +5350,7 @@
       "originalAuthorValue": "White Willow + Cherry"
     },
     "quest.29953F9E8F0A0D7B.quest_desc": {
-      "englishFingerprint": "2cc8ba3970c5c0fa40dd3b359f8540c11900b9ce6dd900bff1cfea84cba61ce8",
+      "englishFingerprint": "708c7a7f40b0cb06ab55b9906541ca68359ffb9ce3e1ba916cff876f9f808099",
       "generatedFingerprint": "6ec921a85b8f20c3eeeaeb3b3526b16388d2cbe4c814ebc44c497cc7788d036c",
       "generatedValue": [
         "В глубинных коридорах бродит &6Daemonium Cruoris&r — охотник за кровью, один из десяти видов этого царства.",
@@ -5365,7 +5381,7 @@
       "originalAuthorValue": null
     },
     "quest.29B003254299103C.quest_desc": {
-      "englishFingerprint": "4f844fc1cc53312ce0d1db69cc68131a4b64c68919348fc31f0df85a8a26df1d",
+      "englishFingerprint": "e071a562890b697f589351edfe4c00f2634dc2abb52d9590805423fac5688dbe",
       "generatedFingerprint": "82f31d78e089eba6c7c6e8f0a9c92538261a8ff904a1be9feb6511028ea554f2",
       "generatedValue": [
         "Большие и великие самоцветы помещают целые резервуары в одну ячейку инвентаря.",
@@ -5652,7 +5668,7 @@
       "originalAuthorValue": "Pink Ipe + Luck"
     },
     "quest.2C0A6D0EC40C766A.quest_desc": {
-      "englishFingerprint": "4aee067667cba9ff7134c8072d6f6f3d2d461f50a2b1677ce327488d1fb3f71b",
+      "englishFingerprint": "fa3bf837894f0a2c03adf7371313e73d7dda06fe58608b5250c65bb2bc9ea210",
       "generatedFingerprint": "d98620f9b7e932d7e26f260d4bce550dd0ba2b5ba8ecbd19493a07e1152a58b8",
       "generatedValue": [
         "В глубинных коридорах бродит &6Daemonium Ignis&r — пылающий, один из десяти видов этого царства.",
@@ -5701,10 +5717,10 @@
       "originalAuthorValue": null
     },
     "quest.2C178EF05E31AE9A.quest_desc": {
-      "englishFingerprint": "ec996f88afba6a27f32cd2d45413a4b64ea05ef50f92aeee9d6078ec383cb3eb",
-      "generatedFingerprint": "f8c8f551a0cc287050cb5ef0072f8163e527bbf7970ea73e36a20e5af8bd6e76",
+      "englishFingerprint": "5e5c6949b6772435b98bcc9efd652b973093c513a6307ecb9a76118c6eee9f71",
+      "generatedFingerprint": "4f09af2967e7cd0ca0f04a3fa4e92cac314dcca08fa36ff18fbe98d2293e0444",
       "generatedValue": [
-        "Внутри каждая &6печать подземелья&r требует &lпростой ключ подземелья&r: его можно найти только в этих сундуках, а создать нельзя. Принесённый с собой ключ ничего не откроет.",
+        "Для каждой &6печати подземелья&r нужен &lпростой ключ подземелья&r из местных сундуков. Принесённый с собой ключ ничего не откроет.",
         "",
         "В здешних сундуках лежат зачарованное снаряжение, помазания, Spiritus и первые культуры тау."
       ],
@@ -5948,7 +5964,7 @@
       "originalAuthorValue": null
     },
     "quest.2E22A601DC126B7B.quest_desc": {
-      "englishFingerprint": "628fbb79ca5bab8d32816b9761505e87dec657177e956578986599c00ea6b71d",
+      "englishFingerprint": "2e4e13b6510dce7f4a158417899925f5a81d52127123e7bc2e2898ebab2b221d",
       "generatedFingerprint": "566c83ff3a551a14578031086054f7de2ff681086e3e041579383d8dcc09156b",
       "generatedValue": [
         "&6Spiritus&r — вторая экономика: валюта душ вместо крови. Его получают с разумными клинками или убивая цели, помеченные кинжалом.",
@@ -6440,7 +6456,7 @@
       "originalAuthorValue": null
     },
     "quest.332F3C08E4014F63.quest_desc": {
-      "englishFingerprint": "2de89a203bb8301bc59c371a16aed691df2e5c3981ddedb690945131f0df2a3f",
+      "englishFingerprint": "cbc9ac63e27b990367084cc49ed4c6331bca78c8b74d3e5944c5741cc63135db",
       "generatedFingerprint": "56148f48cb2ff6bedab514b1c94a1180917a7881e0d8e04534a015c32ced8081",
       "generatedValue": [
         "&6Накопитель духов&r — парящий резервуар на 1,000 Spiritus одного аспекта, откуда их может забирать сеть маршрутизации.",
@@ -6864,7 +6880,7 @@
       "originalAuthorValue": null
     },
     "quest.3617A216FF8BC06C.quest_desc": {
-      "englishFingerprint": "d16853485415e1577962c0048617611e4b42f286f9b93bb9668225d0564c3506",
+      "englishFingerprint": "68302eec18702ff5ec5591a771e22744e675c4114275644ec404c01ccc20f9d9",
       "generatedFingerprint": "2ab68fcadff705704e51b23024c6d5dd021d526b71291b4c41e24e157461e447",
       "generatedValue": [
         "Каждое путешествие собирает подземелье заново, как пазл: комнаты те же, карта новая.",
@@ -6999,7 +7015,7 @@
       "originalAuthorValue": null
     },
     "quest.36BA45620B2BED5B.quest_desc": {
-      "englishFingerprint": "32d073bedac9835169ef23d7c08748216c191a046df7a8a0281d9667cb3820ca",
+      "englishFingerprint": "5d81ac25c8135394dd235598f92354a4aaa9531a77bc2de5368ead894f8dbde9",
       "generatedFingerprint": "4ecf803f4832a7e680db3176ef0e97d7f8dfdde8fc42bfbd3b877357b5e03e07",
       "generatedValue": [
         "&6Руны сферы&r увеличивают вместимость Anima сверх предела даже божественной сферы.",
@@ -7226,7 +7242,7 @@
       "originalAuthorValue": null
     },
     "quest.383F7F715C60252B.quest_desc": {
-      "englishFingerprint": "495675029d6ac88a75e12ccdfc230c4372dff01bc06337f745c7c608d441b218",
+      "englishFingerprint": "ecead2b07675a32365675b3a193b9da0542a70c8ea2b3f1b5fb481fded849b43",
       "generatedFingerprint": "46465d3c57eae8a2cd7dc884b607615778fe0007c8a67b33070fec709dba99c6",
       "generatedValue": [
         "II уровень снова расширяет алтарь. Больше мест для рун позволяет собрать первую полноценную схему: рабочее сочетание скорости и вместимости.",
@@ -7786,7 +7802,7 @@
       "originalAuthorValue": null
     },
     "quest.3CA324BE8531F253.quest_desc": {
-      "englishFingerprint": "3ba704d324c79b84cc1a82f0981f5f8a23d0009db3b9c7b15b34a9002dee2964",
+      "englishFingerprint": "f6b69331c98c7efcbab57aa08b101c02ff5592e62ba7108fc1b84c00071f2243",
       "generatedFingerprint": "baef424664c83856d3a5e4aa4da7ab15cfb5945a7a7930d3b200e07a53a3f652",
       "generatedValue": [
         "&6Слабый осколок крови&r получают в атаноре после постройки этой машины.",
@@ -8010,7 +8026,7 @@
       "originalAuthorValue": null
     },
     "quest.3E563EED3D77FC35.quest_desc": {
-      "englishFingerprint": "a0e5fc7b25882455d181138dda54a79bb3657f614160eae6764bb16588770e03",
+      "englishFingerprint": "4c48388282eba012966823c8df1ce4c18fb370b31efca73e53892021fc67aef2",
       "generatedFingerprint": "8cc1c8e21e2ae6cda658a73266d70d3563973b2f3ed3d2325defb9e868c539bb",
       "generatedValue": [
         "В глубинных коридорах бродит &6Daemonium Animaris&r — охотник, связанный с аспектом души, один из десяти видов этого царства.",
@@ -8073,7 +8089,7 @@
       "originalAuthorValue": null
     },
     "quest.3EC65211B94462DA.quest_desc": {
-      "englishFingerprint": "838c258aa61ff4bb50cf2f797f5757513509cc03bde3ba23f5053cb7049f3a10",
+      "englishFingerprint": "639b0dde96d83b0bb76ced895646b992e8dcce666fe9c45f53a864d9efca2b4c",
       "generatedFingerprint": "b970fa2314fe13602236e2beb5673d360708a4cd491326dc754dc8e4327bca40",
       "generatedValue": [
         "&6Частицу Animus&r можно найти только среди добычи царства. Без неё не создать накопитель духов.",
@@ -8098,7 +8114,7 @@
       "originalAuthorValue": null
     },
     "quest.3ECB062B99C4E4A5.quest_desc": {
-      "englishFingerprint": "497d48c58f9a60c3cbb6beaca247e14802544079f4a9250d822d8e4e8c2baf98",
+      "englishFingerprint": "99752982b23ad418f5cec2a8ad346c6e0aa39e323a4e32a96bf459e815f6e7cb",
       "generatedFingerprint": "975bb1e0c0eb9d55c12d50da634b983fe5fcfdd54a35da4fd69fb7f1a6b35eb9",
       "generatedValue": [
         "&6Телепозер&r меняет местами блоки между двумя отмеченными точками или переносит вас между ними.",
@@ -8150,7 +8166,7 @@
       "originalAuthorValue": null
     },
     "quest.3F2FE793CE5052F0.quest_desc": {
-      "englishFingerprint": "fb7ac8dad0f3be3f7fa789825149fa6b2664eebfd9e986e50a404013949f51f3",
+      "englishFingerprint": "bee4d0179deac407380124be0974d1f43b28384501431a13895798c98aded779",
       "generatedFingerprint": "7c4da5055af4634cc2de159c7c17ca5f2dd475e54a068e3d9471890f697b920e",
       "generatedValue": [
         "&6Сеть маршрутизации&r — логистика мода: узлы, каналы и маршрутизаторы перемещают предметы, жидкости и Spiritus между машинами.",
@@ -8316,7 +8332,7 @@
       "originalAuthorValue": null
     },
     "quest.40C32A4F6DE4B782.quest_desc": {
-      "englishFingerprint": "1ebac69a83893db6f06f9f39b4e0338b1a9be89bfa1317c44b5ab142987ed60b",
+      "englishFingerprint": "3bda0bf160a7f9bd3c3997afc2bdb1c7a9807572efcfbd581a4da5d0365bc3ae",
       "generatedFingerprint": "46182578c14ea9fc6926736be17c17f1bf8a4645daa3d171d7fee464f9691bf4",
       "generatedValue": [
         "&6Атанор&r — третий главный рабочий стол: горнило, создающее осколки, накопители и сложные реагенты, питаемые аурой.",
@@ -8353,13 +8369,6 @@
       "englishFingerprint": "39cfa69eea3081adc684bb1ef7dcc9b7eb26d6a928edaebd8ba705a9f585e7d9",
       "generatedFingerprint": "e50b67c8dd8f0e86d9796021a4330450cad5390e16be93128ab5d6109c2eca3d",
       "generatedValue": "&cДейтерий",
-      "originalAuthorPresent": false,
-      "originalAuthorValue": null
-    },
-    "quest.40F8A44DF4D8DBD6.quest_subtitle": {
-      "englishFingerprint": "8e5c4635d55230b586b74f4cd0989decef8a0bce8b5f66c40e4a5040410ab412",
-      "generatedFingerprint": "3252673d640904acea712d8c9341bb5eacf8356e3a8222b146c60f485cc87906",
-      "generatedValue": "Магматическая + кочевая",
       "originalAuthorPresent": false,
       "originalAuthorValue": null
     },
@@ -8400,7 +8409,7 @@
       "originalAuthorValue": "Balsa + Wenge"
     },
     "quest.419DB4A2A5A5FC58.quest_desc": {
-      "englishFingerprint": "61872c28aa8c8f34b0e2a6ab3130756bc8f624546a69e4fae80b06faf3157955",
+      "englishFingerprint": "bcfd7b17b48342e23fe3d73a53547e7f0314e6a11d7b47b903e325d2ce7bc535",
       "generatedFingerprint": "a0d49b1d3b9de4c0325ed207a99e9290526f022781e677af2ca778d444ac7a4f",
       "generatedValue": [
         "&6Бригадир&r руководит глубинными разработками. Это главный босс царства.",
@@ -8613,7 +8622,7 @@
       "originalAuthorValue": null
     },
     "quest.4393ADF3E4C8B0D4.quest_desc": {
-      "englishFingerprint": "994f75be8d79d563360533f0c18ae1d1864fc4660f23134cdac17517bedb70b7",
+      "englishFingerprint": "550a36dfb6af4fb47e00d05c2e8abb4f3cee728b23b0cd1b452de967e263f536",
       "generatedFingerprint": "0e77c7e6baca9f0a90b3e1f2e4773a112c2e24661c463d638425e2cba0944c94",
       "generatedValue": [
         "У Spiritus пять аспектов: &6Raw, Ruina, Invictus, Nihilum, Vindicta&r. Для разных работ нужны разные аспекты.",
@@ -8730,7 +8739,7 @@
       "originalAuthorValue": null
     },
     "quest.4476319FD2019185.quest_desc": {
-      "englishFingerprint": "59e87e2afe6d3e9d2e04d4d53fc3a01314b7aad40f4d9dfefa833369d726c3d4",
+      "englishFingerprint": "dd175382395ded803fedb2fd41ecec45cecfdf7e743bea225a04aa10709c855d",
       "generatedFingerprint": "32fbcf00229a6b5c5e69483e6a5b56840f7b6657146709eabb7a10b1d206d1b6",
       "generatedValue": [
         "В глубинных коридорах бродит &6Daemonium Voraxis&r — вечно голодный, один из десяти видов этого царства.",
@@ -8747,7 +8756,7 @@
       "originalAuthorValue": null
     },
     "quest.44DC32A27B02CDB8.quest_desc": {
-      "englishFingerprint": "12286144b4173653e303ba8d755ed6f706f27f84962da87748cdefc9969ee05a",
+      "englishFingerprint": "c96fdfae90384ce3de4358dbfb958457c46277f01cb1f8e9d945a3c24dc2143c",
       "generatedFingerprint": "e12bce2ea6b38fecef71ed8b2eca438efffe7c1ba691a080aa38cf0a0bef40b9",
       "generatedValue": [
         "&6Хранение&r и &6привязанные сокровища&r превращают вашу печать в дополнительные карманы.",
@@ -8883,12 +8892,10 @@
       "originalAuthorValue": null
     },
     "quest.459F6257FB16AC47.quest_desc": {
-      "englishFingerprint": "f33de871ec81d32aea1f698beeac48ff1794961ece0293144ce54bce20de9226",
-      "generatedFingerprint": "7648707c85f01732a04187f66b45034db678e6f238e18e8008a1b834f6230842",
+      "englishFingerprint": "3ffee5efbbb9259720445b3ec454c22639065860e4bc075c94014d06fdb22319",
+      "generatedFingerprint": "f85990d44b878ed40ee7af03c4b4d9b9e97f0d11fe597a15fe239aa27828bd67",
       "generatedValue": [
         "Последнее кольцо завершает Ara Vitae. Теперь для каждого семейства рун доступен высший уровень.",
-        "",
-        "Алтарь, начавшийся с одного блока, превратился в собор.",
         "",
         "Алтарь, начавшийся с одного блока, превратился в собор."
       ],
@@ -8964,7 +8971,7 @@
       "originalAuthorValue": null
     },
     "quest.46122A9389875512.quest_desc": {
-      "englishFingerprint": "bf7022840cdb36dd6f068d245cc48e5bc6bc1d0d892dbfb6231db58f942009b2",
+      "englishFingerprint": "224ffe50e7f7711be6bc10a6651b7f3a195ed06244c6fce12fbf2f8cbd1313ad",
       "generatedFingerprint": "520754db29e08d1f5687b862ec6b0314a8fe171697f141fa4a8a1ab18c8ebb25",
       "generatedValue": [
         "&6Ритуалы&r — схемы из ритуальных камней вокруг главного ритуального камня. Они создают мощные разовые эффекты: от работы ферм до прорыва в другое царство.",
@@ -8996,7 +9003,7 @@
       "originalAuthorValue": "Mandarin + Kumquat"
     },
     "quest.4694863405CFB97B.quest_desc": {
-      "englishFingerprint": "0d93ab4375e554d074b870405abc08abe0ba305111751edea707409f4bb64340",
+      "englishFingerprint": "2ff1987b4c2c64324e5e0f469389f6e4eb0fdff25502aec7620f212ef5967999",
       "generatedFingerprint": "d6fe095ac0d7810138fd92537e2ce0f02c8baa5af98d0db513eb5ce2be2338b8",
       "generatedValue": [
         "&6Шахты&r — глубинный уровень царства: двери для шахтных ключей, более свирепые демониумы и руда, ради которой стоит прийти.",
@@ -9179,7 +9186,7 @@
       "originalAuthorValue": null
     },
     "quest.4840F41B536529E3.quest_desc": {
-      "englishFingerprint": "7de24a44cd7ed68d1ee15432dc8ba044a31e5f7f1087439e97ee4105e8dae12e",
+      "englishFingerprint": "fd534568153c7870c0ed0452f33c1f5d79d7af468eab185262d83c3ba1100a8d",
       "generatedFingerprint": "babeac901df1c2b9b27a5ec1a38a916795c8227700e7c406fd8c69c08d47787e",
       "generatedValue": [
         "&6Метательный кинжал с покрытием&r несёт помазание на клинке. Одного броска достаточно, чтобы цель получила эффект нанесённого состава.",
@@ -9389,7 +9396,7 @@
       "originalAuthorValue": null
     },
     "quest.499B8461225D3E74.quest_desc": {
-      "englishFingerprint": "43469f273fa9a6c77fbdb3ea7ac82f539fb7061bcb2f78e6534cc3d1a74f3fb5",
+      "englishFingerprint": "8e6ae65ef8d969b1aedef0d60862343a8c3590e594d28ca13015528f6f46939c",
       "generatedFingerprint": "2d98004437bbc451bc4017ff182019d5071603c1fc9ac94ade4b772508e6c4b0",
       "generatedValue": [
         "Tabula готовит &6помазания&r — временные зачарования, которые наносят на клинки и инструменты перед работой.",
@@ -9476,12 +9483,12 @@
       "originalAuthorValue": null
     },
     "quest.4AE0C2D2D8D145F6.quest_desc": {
-      "englishFingerprint": "a6e47521402aacd6ace2caf3165c7381ce9e62f292d56dc1dc55b2ff0e3a9c92",
-      "generatedFingerprint": "8a53f77f482067b2347f21008e315a23353b371af375e13172cdf34bca68b027",
+      "englishFingerprint": "7f610e1904b9ce99df19f5318232ade30eb1f2434671195f186abd59293a9d22",
+      "generatedFingerprint": "a652c46ac510218984a9b3584cab74e12959f27bbd4a0553447a4aeeef26e628",
       "generatedValue": [
         "С глубиной царство становится богаче: более глубокие печати, лучшие сундуки, частица и босс.",
         "",
-        "Дополнительный маршрут для самой сложной части финала. Необязательно."
+        "Дополнительный маршрут для самой сложной части финала."
       ],
       "originalAuthorPresent": false,
       "originalAuthorValue": null
@@ -9795,14 +9802,12 @@
       "originalAuthorValue": null
     },
     "quest.4EBC5B191A7B12D9.quest_desc": {
-      "englishFingerprint": "5c45ce8d34c578990e22d90cc5c207cbf568034327963f083358da1b597e7850",
-      "generatedFingerprint": "50b0ee73025aca0bb8e7747e6dc1515b59d53ae48b12cc71d90232ea278f46b6",
+      "englishFingerprint": "15d0533166acfbc37aefb81b3b1c764f01a22ae5cb001ff34e67ab174b39eddd",
+      "generatedFingerprint": "bb4ac459a6cfbcfe60924907d1df930298550a5a7e414cb4e942d0eb775cbbc0",
       "generatedValue": [
-        "Руны окружают алтарь, и каждое семейство меняет его: скорость, вместимость, жертвоприношение, сфера и другие. Все начинаются с &6чистых рун&r.",
+        "Руны окружают алтарь. Каждое семейство влияет на него по-своему — скорость, вместимость, жертвоприношение, сферы и многое другое. Основой служат &6пустые руны&r.",
         "",
-        "Сделайте партию: руны понадобятся следующим кольцам.",
-        "",
-        "Сделайте партию уже сейчас: руны понадобятся следующим кольцам."
+        "Сделайте сразу несколько. Они понадобятся для следующих колец."
       ],
       "originalAuthorPresent": false,
       "originalAuthorValue": null
@@ -9836,7 +9841,7 @@
       "originalAuthorValue": null
     },
     "quest.4EE580588CC10C4E.quest_desc": {
-      "englishFingerprint": "726bf68653732af7b6288b554ce914d31a420f7daa183ceaba1a73d387fe21f9",
+      "englishFingerprint": "6131d5572c197ac8d5299d1d3242641099c9a2113f463c94ff7d29f15c6fefe3",
       "generatedFingerprint": "eecf7836ef162a1a03436967a1489d6e57a1e593affb772f70ec63dd354f4074",
       "generatedValue": [
         "&6Демонит&r добывается в глубинах царства: гравий, осколки и необработанные куски его собственного металла.",
@@ -9909,12 +9914,12 @@
       "originalAuthorValue": null
     },
     "quest.4F77EDCEB49EB67F.quest_desc": {
-      "englishFingerprint": "2543c4cf3c22f906feff4ce69cf2b809644c8f9ed38da603f0b0c1dd3c82faf3",
-      "generatedFingerprint": "ec285bc902c552a1b9544a08b1c09fa9b205377a33543dc642176e127d4c1d92",
+      "englishFingerprint": "6e476ed6108098e21aab7b2adc78cc909367c503d89147a3c251b061ced1be99",
+      "generatedFingerprint": "4bf382bd092c0323648eb8faf9e17e2f80313470dd1fa3fe814d2778fce73f4c",
       "generatedValue": [
         "Руны сферы и скорость алтаря усиливают друг друга. Полностью развитое кольцо поддерживает даже расход уровня Divinus.",
         "",
-        "Необязательная настройка для терпеливых. Необязательно."
+        "Необязательная настройка для терпеливых."
       ],
       "originalAuthorPresent": false,
       "originalAuthorValue": null
@@ -9962,6 +9967,13 @@
       "generatedValue": "&cЗвездопальный меч",
       "originalAuthorPresent": false,
       "originalAuthorValue": null
+    },
+    "quest.50150380043F97F9.title": {
+      "englishFingerprint": "718f49ba8a97a7c91c409efa8c1c76e5037bb31e0a16d6298892adcb7b5eeec9",
+      "generatedFingerprint": "9171b0592852e5c359d273086d306bd1225bb193b7df934968e7724534c95fda",
+      "generatedValue": "Улей на полной скорости",
+      "originalAuthorPresent": true,
+      "originalAuthorValue": "Hive-Speed Beepop"
     },
     "quest.5030F1D96457202E.quest_subtitle": {
       "englishFingerprint": "89556e22e69fc0f64a493296ca021c089dddfecda2615504d96e4e94b943eecc",
@@ -10365,10 +10377,10 @@
       "originalAuthorValue": null
     },
     "quest.538E28637FF76912.quest_desc": {
-      "englishFingerprint": "96942d238acfe168fcbc0940bbe961ab3e742e07baebfd739874867057c0d5aa",
-      "generatedFingerprint": "8adef3c8d5a010be5d5d641521c8064abcd4ce566c67371c5158fcbc107ac0a8",
+      "englishFingerprint": "83f48ffbda00e6aba24063adf20092d0061aaee86e23048926f819790d58dd4f",
+      "generatedFingerprint": "7194f90409a696fabe4432dcadf75140731e35627ce32cdf0467fb8230162228",
       "generatedValue": [
-        "Это задание создано &6командой AllTheMods&r или &2участником сообщества&r для использования в сборках AllTheMods. \\\\n\\\\nПоскольку все сборки &6AllTheMods&r распространяются на условиях &e«Все права защищены»&r, это задание нельзя использовать в публичных сборках, выпущенных не &6командой AllTheMods&r, без её явного разрешения. \\\\n\\\\nЗадание намеренно скрыто. Если вы его видите, значит, включён режим редактирования."
+        "Этот квест создан &6сотрудниками AllTheMods&r или &2участником сообщества&r для сборок AllTheMods. \\n\\nВсе сборки &6AllTheMods&r распространяются на условиях &eAll Rights Reserved&r, поэтому без явного разрешения квест нельзя использовать в публичных сборках, выпущенных кем-либо кроме &6команды AllTheMods&r. \\n\\nКвест намеренно скрыт. Если вы его видите, у вас включён режим редактирования."
       ],
       "originalAuthorPresent": false,
       "originalAuthorValue": null
@@ -10434,7 +10446,7 @@
       "originalAuthorValue": null
     },
     "quest.54AB11938676D4C7.quest_desc": {
-      "englishFingerprint": "48fe8d667f39819073c63e61b32b8c73b0ca99f4365af8e631f6163722d06a66",
+      "englishFingerprint": "5567efd1c43e35cf06e863a13ac3914264adf304448a6788ac9ecb6f8f089bcb",
       "generatedFingerprint": "c352f4edf95365a48186a2daf8bf132729c7e0440223d114a1d3dd1c53eb77ea",
       "generatedValue": [
         "Этот верстак удваивает обычные руды с помощью реагентов: железо, золото, медь и прочее превращаются в двойной выход продукта.",
@@ -10619,7 +10631,7 @@
       "originalAuthorValue": null
     },
     "quest.564AD8763F753C74.quest_desc": {
-      "englishFingerprint": "18439225a319d070193d9a9a6cca21edd692aabdcb51a38e1fde10ca53c095f2",
+      "englishFingerprint": "f73c1ed3857a9d1908114dd802c96eb80e294936c588bfba34f4d1668f996647",
       "generatedFingerprint": "d689da45a7550436d00146b18d2f4fd2c2aebb22a767091559e8e5241301a1bc",
       "generatedValue": [
         "Tabula Vitae также наполняет &6алхимические флаконы&r: из Anima здесь варят питьевые, туманные и взрывные составы с различными эффектами.",
@@ -10672,7 +10684,7 @@
       "originalAuthorValue": null
     },
     "quest.56983FF3D82AF789.quest_desc": {
-      "englishFingerprint": "adab31d48c998b51ce1cbc5e3ce046d6c08f6c8f3521dbe2f8a5c2e5b997dc92",
+      "englishFingerprint": "7c277080191ac4290ce0b6b3daa74e6b536fe11269aab36d4ea99d6036579717",
       "generatedFingerprint": "7b202cb8a9c9af7ee8013d5020c1dd73d6051dda44e3833590b36e2f8930c954",
       "generatedValue": [
         "&6Несовершенные ритуальные камни&r сами по себе вызывают небольшие разовые эффекты: смену дня и ночи, дождь и другие быстрые трюки.",
@@ -10729,7 +10741,7 @@
       "originalAuthorValue": null
     },
     "quest.56DDCB2865CEB9D3.quest_desc": {
-      "englishFingerprint": "afffdfb5c274453f423f86e90898dd8b3461cf6fa0e1acee8a32e38fff351962",
+      "englishFingerprint": "9682f00782afd0e7c56e5cfe7054a79fc670f1395befd25b387b76332a63dea6",
       "generatedFingerprint": "25ef38b2fc0121962042957e20cef6ceab57cb3ed4838bcd506a61bd3df728b9",
       "generatedValue": [
         "&6Измеритель ауры Spiritus&r показывает пять шкал текущего чанка прямо перед глазами, пока лежит у вас в инвентаре.",
@@ -10779,7 +10791,7 @@
       "originalAuthorValue": null
     },
     "quest.56F4E4845B8F12BB.quest_desc": {
-      "englishFingerprint": "e24f499225a031ca50d39ca822951836815259ab06da711150f741544c86a01b",
+      "englishFingerprint": "aaa8090ae2d2682f6ba60b67d60c5532da0447a76e47edbfb7b0ccb36a29fe17",
       "generatedFingerprint": "a1a3bddd419dd396113e79840178a2d56ef4fed6e458a1cb3548aba4071088a9",
       "generatedValue": [
         "Привязав сферу, нажмите ею правую кнопку мыши рядом с алтарём, чтобы пожертвовать свою кровь: чаша наполнится EV. Вдали от алтаря сфера сохраняет подношение на потом.",
@@ -10866,10 +10878,10 @@
       "originalAuthorValue": "Lawson Cypress + Oak"
     },
     "quest.5785D68A5F1ED2D2.quest_desc": {
-      "englishFingerprint": "c43d33bdb80de8659171acfd2f4beab58a8e62c0949c54aac7653bbc7e9ea5b9",
-      "generatedFingerprint": "482d8d5ae1f9426bdd57e6da64253129cdb6ac1aee87fb4dff5810cc3d7c825b",
+      "englishFingerprint": "a48d1e6cbe4368102a954c79a4fe7452f744fef8ca6cc130d563c6bed873ab5d",
+      "generatedFingerprint": "6dad4d4c4ac39963bc15b4c589c735b06e9f4af68bedfa42ee1e27af1761af9d",
       "generatedValue": [
-        "&6Тау&r растёт только в Царстве демонов: плоды тау, насыщенное тау и масло тау можно получить лишь внутри.",
+        "&6Тау&r растёт только в Царстве демонов. Там можно получить слабый тау, сильный тау и масло тау.",
         "",
         "Оно нужно для сада благовоний и алхимии среднего уровня. Соберите его, пока будете там."
       ],
@@ -10955,7 +10967,7 @@
       "originalAuthorValue": null
     },
     "quest.58248AF507380501.quest_desc": {
-      "englishFingerprint": "32edd59b2a6724df2e850c72f87e7691457f6ca5741dafd1acd9990beae67da3",
+      "englishFingerprint": "cfa63de2b27afdad534db164b016dc2096f4d4fa68f126c6538f8cf164fd4aa1",
       "generatedFingerprint": "48634801b4459b29784fb230ae28e52c0a3ac130a4e5fbe53753018507255c83",
       "generatedValue": [
         "Снимайте зачарования со снаряжения, которое вам уже не подходит, и сохраняйте их для повторного использования.",
@@ -11274,7 +11286,7 @@
       "originalAuthorValue": null
     },
     "quest.5A99B71DB0C6A42A.quest_desc": {
-      "englishFingerprint": "a6656392d2265a42746cf6aae4538e29c407245cef61e301e70188aad3c363d9",
+      "englishFingerprint": "20d308bd505dd0e337284807a8048dba03c485d7cecf2c09dfe4c14ebdc6e242",
       "generatedFingerprint": "da31822d6bbaa7201898ef1d9727056f87ad0f5dc08d3321c0e23815be6a32f1",
       "generatedValue": [
         "Печати бывают разных уровней. Простые ключи открывают Преддверие; для дверей в глубине нужны &6шахтные ключи&r и кое-что посерьёзнее.",
@@ -11322,7 +11334,7 @@
       "originalAuthorValue": null
     },
     "quest.5AA17C1657E8E5DE.quest_desc": {
-      "englishFingerprint": "75ff8e672a820410d4e91bd56aad08d9b78ff1f5419a1e6bd16e091716c61f76",
+      "englishFingerprint": "12036b6f15a909521684197096a0cefd7327f6586e42dd36cb9c314fbc8fbef7",
       "generatedFingerprint": "58a3751848a8095ea076a6a7fc9135f45904add84064be0147085db17ccbb3ba",
       "generatedValue": [
         "Разумное снаряжение развивается, только когда его носят и используют. Дайте ему работу.",
@@ -11381,7 +11393,7 @@
       "originalAuthorValue": null
     },
     "quest.5ACB4565C6B2466C.quest_desc": {
-      "englishFingerprint": "9ab704e198e34dd4bb774472cb66e24341df85b063a64dff197dcf09be12cc7e",
+      "englishFingerprint": "46a0b0953a260601444c7a5ccf0a62319377caedb9f1c5b00118c5a4e95c1610",
       "generatedFingerprint": "1b9b044639d0a8885f001b3ed6f1da3936e0922c30cdaf053f90f82946d7864e",
       "generatedValue": [
         "Подайте на тигель &lсигнал редстоуна&r, чтобы обратить процесс: пустой самоцвет внутри будет &lнаполняться&r аурой чанка, а не отдавать её.",
@@ -11544,7 +11556,7 @@
       "originalAuthorValue": null
     },
     "quest.5BDD9D290D63ECE7.quest_desc": {
-      "englishFingerprint": "5561f4f1a41cc408f0ba91c0cfe9dca7371be2cc954b0d6dca7416d20d4a0555",
+      "englishFingerprint": "9813c2b99ef04ef34cbecc8d12e003de7033496cd95ef7c788e8bc8498e60321",
       "generatedFingerprint": "2a2b93ad544f2e8e146a8b47af66d26691601ad2ec51333a96d1f3c2be1687a1",
       "generatedValue": [
         "В глубинных коридорах бродит &6Daemonium Rancoris&r — злобный, один из десяти видов этого царства.",
@@ -11602,7 +11614,7 @@
       "originalAuthorValue": null
     },
     "quest.5C3EA8B4F5949406.quest_desc": {
-      "englishFingerprint": "22f1bb0bdcba66f7b8f7ba7dc1b8f28a08633ad25585f1ed3950cefeb6b8e66a",
+      "englishFingerprint": "ba27dea8c85fe193ccab9f6f327c88f04ace306feb3cd257ba211faac9dcc5f2",
       "generatedFingerprint": "3473e8344179c6769ce36a08cc24c35758e3d58e40321e8b673f3d041c29ca8e",
       "generatedValue": [
         "&6Кузница адского пламени&r — второй верстак: здесь создают разумное снаряжение, улучшенные самоцветы Spiritus и предметы для средней части мода.",
@@ -11659,7 +11671,7 @@
       "originalAuthorValue": null
     },
     "quest.5C7581C81669C499.quest_desc": {
-      "englishFingerprint": "8ac38a9ede6a9e2bb0e4d880e881c46c8dd4fc2bcdbffe94e5f333243c64e96a",
+      "englishFingerprint": "3c4ccae6a569855ed7f0b692d21e15ee323e1b36823571c18c87704cf6bde745",
       "generatedFingerprint": "9329862f65a5d4fcd1bf5046b6012f68158e422c56a93251693841e54ab78f00",
       "generatedValue": [
         "&6Быстрый шахтёр&r ускоряет кирку, &6зелёная роща&r выращивает посевы, &6магнетизм&r притягивает выпавшие предметы.",
@@ -11885,6 +11897,22 @@
       "originalAuthorPresent": true,
       "originalAuthorValue": "Reactor (Basic)"
     },
+    "quest.5F8B53354BCA4474.quest_desc": {
+      "englishFingerprint": "c6170535a0abc091021c0a46aab2888c815c9e023346642b314e868c2a128ca6",
+      "generatedFingerprint": "23117d28e99f253ce72c664b720046ccf37047a14a72e75f8401bb1ebec6f8fe",
+      "generatedValue": [
+        "В этой сборке книга переработки отключена. Сдайте ингредиенты её рецепта, чтобы открыть достижение за переработку и получить исходные награды. Предметы будут израсходованы. Если достижение уже открыто, повторно получить награды за него нельзя. Прогресс задания общий для команды, но каждый игрок забирает награду отдельно."
+      ],
+      "originalAuthorPresent": false,
+      "originalAuthorValue": null
+    },
+    "quest.5F8B53354BCA4474.title": {
+      "englishFingerprint": "87e595ffa1fe9a968f63a65438aa1d65de2e621f7f9695d46e7293dcf4405276",
+      "generatedFingerprint": "95ba7e884657ad13de220d9a611597e3630a6e1854e1f2fc2fa6264f4acc33d3",
+      "generatedValue": "Основы переработки",
+      "originalAuthorPresent": false,
+      "originalAuthorValue": null
+    },
     "quest.5FBA199E0B7F1585.quest_desc": {
       "englishFingerprint": "8ae1222b384a4ce04dceab38c0da1c5ff447e0a111ddb7615380549d04a005b9",
       "generatedFingerprint": "a4ad1d945f2c0f277d4f283120c51f9ab832c3008b3eb53ded92486ebda77543",
@@ -11953,7 +11981,7 @@
       "originalAuthorValue": null
     },
     "quest.602884068EC40EDB.quest_desc": {
-      "englishFingerprint": "e1b183eac259bdce4b2f19c6b3a7c49d406d2b72e23dce019efb8280acb2abe5",
+      "englishFingerprint": "288dab8dcfdfb9c9473a6835a66cf1d620c0c059fe6702f2207d773f7731ac83",
       "generatedFingerprint": "3517d24db168b0e270658ca0e5ec09e0a5c79b0fd4a4790fe3ee2d537344d1e3",
       "generatedValue": [
         "&6Разумные&r инструменты и меч — живое снаряжение. Убийства разумным клинком сразу приносят Spiritus, без предварительной метки кинжалом.",
@@ -12045,7 +12073,7 @@
       "originalAuthorValue": null
     },
     "quest.6101AB772B0317F1.quest_desc": {
-      "englishFingerprint": "44210b6ca66fda09498f4ea6d9d490d2d09a219dabdb47c459619e1ed6de69fd",
+      "englishFingerprint": "6fc30c05ef6d6e99ca2ccf344484412a2f731d2559eca792a26574a26caf30ea",
       "generatedFingerprint": "cc256c26e6098d9c217ec4e0e5078cae9b19376a110bd8e486791715bb7d8c44",
       "generatedValue": [
         "Ваша &6Anima&r — невидимая сеть души, хранящая EV для всей витэмантии: печатей, ритуалов и сфер. Когда запас иссякает, некоторые предметы вместо этого расплачиваются вашей плотью.",
@@ -12118,7 +12146,7 @@
       "originalAuthorValue": null
     },
     "quest.6171A7D347B9DFF4.quest_desc": {
-      "englishFingerprint": "2f76071001c914eeaae49a0aa3780be75f08b42e1739b2bfbe2b199944f06205",
+      "englishFingerprint": "d3dfcbccb6c3c8f9ad6174e2728d8b35abf26a26b9422a02c067044c5df2db52",
       "generatedFingerprint": "d3a381253d87877ec7739954a5bf25434482f3f71a31ed3aa38bb3e955e7797e",
       "generatedValue": [
         "&6Ритуальный прорицатель&r показывает нужную схему ритуала и его стоимость, прежде чем вы потратите камни.",
@@ -12203,7 +12231,7 @@
       "originalAuthorValue": null
     },
     "quest.62341583003C250F.quest_desc": {
-      "englishFingerprint": "58eae3b063727cc150543bed3440c5400e92c5803045aadc9f7ecbc676055371",
+      "englishFingerprint": "3395bc8c7872ffe1dd9fea043a6640a8786fcd1cafac8c8629f3931a5a6c4ff5",
       "generatedFingerprint": "67719fb8c534e507e9e80435a1e5f24a74d5e5839dd8aa35023d53dd2e2b3e1d",
       "generatedValue": [
         "В глубинных коридорах бродит &6Daemonium Doloris&r — несущий боль, один из десяти видов этого царства.",
@@ -12301,7 +12329,7 @@
       "originalAuthorValue": null
     },
     "quest.62F71D88F1ED68B8.quest_desc": {
-      "englishFingerprint": "a21a2e53ddd7378dad3c17715c962350259ebf19b9e43c2b40e00749573397d3",
+      "englishFingerprint": "77cf546dfbbe9ed824bb62dd9c7a8af57a95b1fc12bb369707b91faeea08950e",
       "generatedFingerprint": "c3351c455bdf621307d32241205409e2ea01b1f52d89cba3482e451a0f809b04",
       "generatedValue": [
         "В царстве обитают десять видов демониумов, каждый со своим аспектом и нравом: Animaris, Cruoris, Doloris и остальные. Из каждого выпадает своя добыча.",
@@ -12358,7 +12386,7 @@
       "originalAuthorValue": null
     },
     "quest.63BEB615CC08733D.quest_desc": {
-      "englishFingerprint": "a356915c3734cdf210d0d75e0750067b1df0745b761a6616a2e4d9a4c6248790",
+      "englishFingerprint": "0c695e64d2c2f5bfdaff6c7d22f9bd7c9e159ad973d644025c6143b5a6ae2813",
       "generatedFingerprint": "bba0eb7d6eb3f8bd191493adadeac64dce0aac33267e04e72f19a27303ff872e",
       "generatedValue": [
         "В глубинных коридорах бродит &6Daemonium Fervidis&r — неистовый, один из десяти видов этого царства.",
@@ -12532,7 +12560,7 @@
       "originalAuthorValue": null
     },
     "quest.65BD73DA55BCC624.quest_desc": {
-      "englishFingerprint": "466534378d1530603d095dab3d5d6ffffeabe2249d2eae477b108f9b2e7481c0",
+      "englishFingerprint": "863aeb71d3104550cc97595dc9c92aafda55e08f91219c508446c3a7cd1d4091",
       "generatedFingerprint": "cdc29de220a92c0ac22922d88f579bc933e811e9c253bece72936584dd1735f1",
       "generatedValue": [
         "Neo Vitae посвящён витэмантии — искусству превращать собственную кровь в силу. Эта глава проведёт вас по всему пути, от первого пореза до самого Царства демонов.",
@@ -12582,7 +12610,7 @@
       "originalAuthorValue": null
     },
     "quest.6607F68E3F0B6243.quest_desc": {
-      "englishFingerprint": "901d553afc9a03a543f06d5b002ef33e2ac4212820a46e7485c3f7423c426ed0",
+      "englishFingerprint": "a6e1d77f67fd5b2c3fbdd9760248b972851e636e422b82578d7c89ff1c57d789",
       "generatedFingerprint": "ae29b7ad7c70898df5a3e4f8e46b48dbdad7ba04e36f3a0b6c4395bd0788c5f6",
       "generatedValue": [
         "В глубинных коридорах бродит &6Daemonium Glaciaris&r — ледяной преследователь, один из десяти видов этого царства.",
@@ -12659,7 +12687,7 @@
       "originalAuthorValue": null
     },
     "quest.671F7551CBDF462F.quest_desc": {
-      "englishFingerprint": "481f0c7cd37a108c3e58dcc8a87e35c396e4184827fbe312b5730c62e000ae95",
+      "englishFingerprint": "eb4b2cceebe6ee6fca6b9f5211698aedb603386c220eb34110fa9564da47c6ab",
       "generatedFingerprint": "c83055c87b4a515232163d59f4dd5b65b1097c09dc25a0513f3ff1d50216c90b",
       "generatedValue": [
         "Ритуал III уровня пропускает Преддверие и переносит вас в &lБесконечное царство&r — процедурно создаваемое сердце измерения.",
@@ -12785,7 +12813,7 @@
       "originalAuthorValue": null
     },
     "quest.678017C531F68528.quest_desc": {
-      "englishFingerprint": "85998c471dcd1eae8dce958fac67f69b57e57312454e402c3f4fdb17ef77b158",
+      "englishFingerprint": "77033ebe707a3bf5698cc2eaba61416d5986320dde6acbbad6f6fe51144b6751",
       "generatedFingerprint": "bbd646ce33d5b134fbb10bae6857014c96c534b1a89445de297aceda796edbf8",
       "generatedValue": [
         "Печати — ваши рабочие инструменты: каждая выполняет одну задачу, питаясь EV из Anima.",
@@ -13102,7 +13130,7 @@
       "originalAuthorValue": null
     },
     "quest.6A866C75EE839078.quest_desc": {
-      "englishFingerprint": "c81056586726cbf50aa5d57efd63c4e8871653b74ec65eab187ef88338ba73dc",
+      "englishFingerprint": "6ca040984c0528b406922023667ca1cdee5c7b744d325992608bd0f4a747447d",
       "generatedFingerprint": "1f11084e57c8630c22fba1d72c1ff957c7476f58e97332beb18735b9207a8fd4",
       "generatedValue": [
         "Стихийные печати меняют местность и погоду: помогают летать, обращаться с лавой и работать со льдом.",
@@ -13737,7 +13765,7 @@
       "originalAuthorValue": null
     },
     "quest.702FC3E5D0D6C31F.quest_desc": {
-      "englishFingerprint": "a9afd421d72fca4da0020894c1da45e55770cfd9a763929aa9e97527fd52e9f1",
+      "englishFingerprint": "48694b710240b487249cf3b83a2ee686ef5274413cb8200745b75c802124095c",
       "generatedFingerprint": "4c5e1185208eec5d027b185370b8dc4106d49f0362a28288929ceba53a93a2a8",
       "generatedValue": [
         "&6Божественная сфера&r: &l10,000,000 EV&r — самый вместительный сосуд витэмантии.",
@@ -13822,12 +13850,12 @@
       "originalAuthorValue": null
     },
     "quest.70D2718D54785867.quest_desc": {
-      "englishFingerprint": "780b6ba549e82cfc3ddcdb763c8926a1ad5d1694a13d2812998f786291d1f3a5",
-      "generatedFingerprint": "3e9e759a5a2f29666b67c77bf9214294fa0a4c1f5e6bbd29ff156d0728e7aef6",
+      "englishFingerprint": "aebe14d7dc5d6f4be25ba3e6eefad9b55e5d9d8f9bd0fb24d3f6132617906402",
+      "generatedFingerprint": "b3af6ae3b1b6bff6635794a31fc5b5a7dd8c8a49f21cbe6f87b7a222f7fd9b19",
       "generatedValue": [
         "&6Тигель Spiritus&r сжигает самоцветы и кристаллы, превращая их в &lауру&r — Spiritus, рассеянный в воздухе чанка, где стоит тигель.",
         "",
-        "Загружайте в него заряженные самоцветы или кристаллические осколки."
+        "Загружайте в него заряженные самоцветы, рассыпную эссенцию Spiritus или кристаллические осколки."
       ],
       "originalAuthorPresent": false,
       "originalAuthorValue": null
@@ -14029,7 +14057,7 @@
       "originalAuthorValue": null
     },
     "quest.71E0D06EA65172CF.quest_desc": {
-      "englishFingerprint": "ea65798829e291fb5d3d53800f4f923ac95a824b750bdd136833f6497e11cc1b",
+      "englishFingerprint": "8aabedebc5be4b28ee3565175b673cd21dd942ecfe6016301de7d602f2fafb62",
       "generatedFingerprint": "ea47df59c9e18109e773e487f83cbe808e171f66bc1ea10229809074c003d13a",
       "generatedValue": [
         "Алтарь также создаёт &6метательные кинжалы&r — ваше первое дальнобойное оружие и основу получения Spiritus.",
@@ -14185,7 +14213,7 @@
       "originalAuthorValue": null
     },
     "quest.73391A08D7615C77.quest_desc": {
-      "englishFingerprint": "123357af1435ef8a6b976666c15515036ac8bbba5354c5bc89d587c1a7d425d6",
+      "englishFingerprint": "5d72f032bfd18af8845ce537c609044456495d87c78f1f02c32107da214114b1",
       "generatedFingerprint": "806a98c95e3f5f2881813e10f97acfeb63746b88195801303174f5188fca5e72",
       "generatedValue": [
         "Поставьте &6Ara Vitae&r на ровную землю и положите на него &lалмаз&r. Без собственного источника энергии алтарь забирает кровь у стоящих рядом и превращает её в &6Essentia Vitae (EV)&r.",
@@ -14342,7 +14370,7 @@
       "originalAuthorValue": null
     },
     "quest.759B0D6F8C0CC1EF.quest_desc": {
-      "englishFingerprint": "86f465c71288f6f845a7f17c0c6f79723f75553879d495b6b7d3c296b1741acd",
+      "englishFingerprint": "97fbdb3c8edafb95fe56d6df311a1210ce08078dfd122dfe3803b6c649d661c7",
       "generatedFingerprint": "f22a3289028c5411cc7a209af3160d8cbd2b045b247b870a25e13c914d0e90a2",
       "generatedValue": [
         "Первое улучшение алтаря — кольцо рун, уложенных в камень вокруг Ara Vitae. На I уровне открываются восемь мест для рун.",
@@ -14571,7 +14599,7 @@
       "originalAuthorValue": null
     },
     "quest.770A5CCB2B571FD0.quest_desc": {
-      "englishFingerprint": "dc5456726a530e83709aeb51d7b3a36d6ef60e2bd7920b7d0ede5ff0e8d178ca",
+      "englishFingerprint": "4949dce3a3524879544c8b0846fc5d329d1e9143dd17456530a129f788dfded6",
       "generatedFingerprint": "d537eb3d3eb8bdfe9b22e2ac08bc07cc21fd73c86d82d511278d2c540fead1e0",
       "generatedValue": [
         "Сфера во второй руке подпитывается каждым убийством: &l10 EV за каждую единицу максимального здоровья&r жертвы поступает в собственный резервуар сферы.",
@@ -15217,7 +15245,7 @@
       "originalAuthorValue": null
     },
     "quest.7AFEB7A91DC8F413.quest_desc": {
-      "englishFingerprint": "02f09c61da29e2c5984e7ed21ad777bb5b4e5d864aa1cb5b1aa6bb8ad95ecbf4",
+      "englishFingerprint": "c94a8bd29540ceb9cb947a92e6ba2ed8e70e71b8f4019f695dbac66fe1c7a5f3",
       "generatedFingerprint": "6bfbc7169639367da1884cedbae67c0327c41aff40b76ae6c3dd158258a31c0c",
       "generatedValue": [
         "Создайте &6сферу ученика&r на алтаре I уровня. Вместимость Anima вырастет с 5,000 до &l25,000 EV&r.",
@@ -15263,7 +15291,7 @@
       "originalAuthorValue": "Silver Lime + Cherry"
     },
     "quest.7B293C32824033F9.quest_desc": {
-      "englishFingerprint": "14ceeb12cd64f49802dfd345c70244226f0211192ff2dad31828f3e56d84db67",
+      "englishFingerprint": "9c188754242f17507bb857d3cb0eda404fd00cd0fcc6d7e42337d40ceb798339",
       "generatedFingerprint": "c8d3e085fc44b1600a88d480f4d563496953743790c10e93f26d8bf51d2785bd",
       "generatedValue": [
         "&6Crystallarium Maleficum&r выращивает кристаллы Spiritus из необработанных осколков, подпитываемых аурой.",
@@ -15599,7 +15627,7 @@
       "originalAuthorValue": null
     },
     "quest.7CF9A68167ADAD1A.quest_desc": {
-      "englishFingerprint": "8dbbe7dfd2ae71a2ca8c9efcb1ae3e06ee90df5bf4cbf16acd1e6a0ab87aaa3b",
+      "englishFingerprint": "1c86d2832db901fe92453639dcc9eb984c639b63cc2c303e70217e3f4221d459",
       "generatedFingerprint": "bef79d87cb6814d88e5c453d2b1334b837a61ce56d09e7870c37c0181515715d",
       "generatedValue": [
         "Производительность жертвоприношений растёт благодаря рунам скорости алтаря и вашему бонусу к жертвоприношениям.",
@@ -15944,7 +15972,7 @@
       "originalAuthorValue": null
     },
     "quest.7FEB1850709B6C3B.quest_desc": {
-      "englishFingerprint": "767847a5dc228c40b4c19cc0d320d2c56b68edf84f956694691ae1d15820eb00",
+      "englishFingerprint": "d9b206895dd069ff47c28e2202d39675c6b0c1e024652d8961bf1adaf3f7efe3",
       "generatedFingerprint": "3aa9114746708f43d72832f6c7349ad0153031d7203f8d744f34c1147a26dd76",
       "generatedValue": [
         "В глубинных коридорах бродит &6Daemonium Corrodis&r — разъедающий, один из десяти видов этого царства.",
@@ -15973,6 +16001,29 @@
       "englishFingerprint": "b185234443253b6119b10416a4649828c99f92a2fd2197d88e8960b038eefb87",
       "generatedFingerprint": "079d91996d11dc4e52eda51af43c3a25968bb43ba1f26e47d666d297fee790e3",
       "generatedValue": "&3Скалковый передатчик",
+      "originalAuthorPresent": false,
+      "originalAuthorValue": null
+    },
+    "quest.E6861E48F2134892.quest_desc": {
+      "englishFingerprint": "c6170535a0abc091021c0a46aab2888c815c9e023346642b314e868c2a128ca6",
+      "generatedFingerprint": "23117d28e99f253ce72c664b720046ccf37047a14a72e75f8401bb1ebec6f8fe",
+      "generatedValue": [
+        "В этой сборке книга переработки отключена. Сдайте ингредиенты её рецепта, чтобы открыть достижение за переработку и получить исходные награды. Предметы будут израсходованы. Если достижение уже открыто, повторно получить награды за него нельзя. Прогресс задания общий для команды, но каждый игрок забирает награду отдельно."
+      ],
+      "originalAuthorPresent": false,
+      "originalAuthorValue": null
+    },
+    "quest.E6861E48F2134892.title": {
+      "englishFingerprint": "9aa4a557a2f6984b16554b5306bd2bd9cfa3790a19522ab066e386589c13ce23",
+      "generatedFingerprint": "2976fced09adbb2285deb651340985c6c0b6ace1512c23e2d2d7e950b5697ba3",
+      "generatedValue": "Знания переработчика",
+      "originalAuthorPresent": false,
+      "originalAuthorValue": null
+    },
+    "reward_table.00E1FAFD0EF07752.title": {
+      "englishFingerprint": "b0ccd2e6fe5a747d08d799647d9ef20fe2b9968a51a994ca12ee3a31bef98c32",
+      "generatedFingerprint": "3171dec2f39e9babf9a432d46349763904fd7d20274e8cc1c505e900106dcc7e",
+      "generatedValue": "Modern Industrialization — материалы паровой эпохи",
       "originalAuthorPresent": false,
       "originalAuthorValue": null
     },
@@ -16031,6 +16082,13 @@
       "generatedValue": "Immersive: сплавы и детали",
       "originalAuthorPresent": true,
       "originalAuthorValue": "Immersive: Alloys and Parts"
+    },
+    "reward_table.0F18B2B15BE4FF2B.title": {
+      "englishFingerprint": "ca0383c374709af372685ef4c2885cfd421c70072512ccb7601673b44e5701f0",
+      "generatedFingerprint": "159324cebbb23cc7d0b4df2db1b5f5a2a51fc58aaaf83f521f0f34f9f0e99ade",
+      "generatedValue": "Modern Industrialization — награды паровой эпохи",
+      "originalAuthorPresent": false,
+      "originalAuthorValue": null
     },
     "reward_table.11204745E52B4C0C.title": {
       "englishFingerprint": "4f4a16cc7537c93e24e47f1ca9d3b1e6d647fa247e0b7e02ce937949f1878726",
@@ -16095,12 +16153,33 @@
       "originalAuthorPresent": true,
       "originalAuthorValue": "Immersive: Building Block"
     },
+    "reward_table.2B3CE3172F836885.title": {
+      "englishFingerprint": "b770bd604b0ce55d9db6faf856a595267304a3f88cdd06b595ba428de6120724",
+      "generatedFingerprint": "5fae76b61169327865bd60946253d38e4a15a68f5ff3bd09aa5260663edf9a59",
+      "generatedValue": "Modern Industrialization — компоненты финального этапа",
+      "originalAuthorPresent": false,
+      "originalAuthorValue": null
+    },
+    "reward_table.3602F483568B92BA.title": {
+      "englishFingerprint": "4c8e9c1a7a5f40efbbdb46ef8dd234ecfabeeb2af71f06d1f8ba3ea7335a85da",
+      "generatedFingerprint": "a9fed9052da679841aa681d9a0ab1c2f016f9923047fd46c47734c9d94cd84eb",
+      "generatedValue": "Общие награды — разное",
+      "originalAuthorPresent": false,
+      "originalAuthorValue": null
+    },
     "reward_table.37F912BDB7C8E6B6.title": {
       "englishFingerprint": "7a1c990ca1960fc3b71b9224753e0082eb4e928d71cf1ad0bd3d6eeb9760bf7d",
       "generatedFingerprint": "0512a54790cc67346437d2753e9ababb493f44c6f20f43656fdaef0f69f30fae",
       "generatedValue": "Деревянные ящики 1x1",
       "originalAuthorPresent": true,
       "originalAuthorValue": "1x1 Wooden Drawers"
+    },
+    "reward_table.38EA3D35FF94DD47.title": {
+      "englishFingerprint": "142daae548750489ed398817bfa60fc2b7bc64efb56fe910b6b9341cb1a0973e",
+      "generatedFingerprint": "2530f64051f4ec975e157a38499829b8366e3763995efe45be7dd63d64a05b4f",
+      "generatedValue": "Modern Industrialization — базовые электрические компоненты",
+      "originalAuthorPresent": false,
+      "originalAuthorValue": null
     },
     "reward_table.3A3BDBA4E9AD13C4.title": {
       "englishFingerprint": "9ae794bad4148accf75c33420370d33d6f4591fc0ee4d783670ed95f0fc6841f",
@@ -16115,6 +16194,13 @@
       "generatedValue": "Powah: начальный уровень",
       "originalAuthorPresent": true,
       "originalAuthorValue": "Powah: Starter"
+    },
+    "reward_table.3EFA2A65D70FADCC.title": {
+      "englishFingerprint": "11f5852e956b1e6fd66a4f4b79b4c13cefbc1c339d00034f1326b4eca04c676f",
+      "generatedFingerprint": "18c3c36427142e5475f65eae9c4b3ec58afebeb466768489787467aca6df80a3",
+      "generatedValue": "Oritech — улучшения машин",
+      "originalAuthorPresent": false,
+      "originalAuthorValue": null
     },
     "reward_table.43C220CBD5447FE6.title": {
       "englishFingerprint": "fa6ee1afe5171eafe4371a62387a4eeff675d4561a14788a8e23d3dabc538fd0",
@@ -16221,6 +16307,13 @@
       "originalAuthorPresent": false,
       "originalAuthorValue": null
     },
+    "reward_table.5F919CCD30D9E7F6.title": {
+      "englishFingerprint": "06a671882ea4c900a7cac7f3faff05f0bd39bdf4cd57a2ea9d713dd5d3a7019e",
+      "generatedFingerprint": "3be3df2b82ee87030ce668190589907fba134b28ad147c23d98c087960155667",
+      "generatedValue": "Modern Industrialization — продвинутые электрические компоненты",
+      "originalAuthorPresent": false,
+      "originalAuthorValue": null
+    },
     "reward_table.611A165B35847A5A.title": {
       "englishFingerprint": "750c8233256bf54e69c08a69749872b4d3cb55f8b6225854048e8d3ee8368251",
       "generatedFingerprint": "6bc3492e4bfd59a50b6dafce6bf2f856d7311a44baf7c051ccf2fc73cfe154aa",
@@ -16249,6 +16342,13 @@
       "originalAuthorPresent": true,
       "originalAuthorValue": "MA: Basic Rewards"
     },
+    "reward_table.639509C7B28C90DF.title": {
+      "englishFingerprint": "7bea2b85c2ccd67fbfa2b8a55fe4b9142263e373a957de302a9159254cb9fda8",
+      "generatedFingerprint": "2ccca32571d7f7fa9435bcd48943dc37fd13eb747993b699cbc962a5632f6a0a",
+      "generatedValue": "Старые задания — легендарные награды",
+      "originalAuthorPresent": false,
+      "originalAuthorValue": null
+    },
     "reward_table.63E11953DD289422.title": {
       "englishFingerprint": "ee6f99a639a55ee4f4ba03cba7a941fd1071d63217dd19358cc2902211cfcff6",
       "generatedFingerprint": "4673dbec1b3db31bb457994f93b79c3d944595361484c7a0ca15de419e34d4d5",
@@ -16262,6 +16362,13 @@
       "generatedValue": "MA: мешок семян уровня 3",
       "originalAuthorPresent": true,
       "originalAuthorValue": "MA: Tier 3 Seed Bag"
+    },
+    "reward_table.677C7D01E9C0064B.title": {
+      "englishFingerprint": "3fb56417f1f13bc6b9db8c652b268f844afd992723664e9e2fec9acef099d329",
+      "generatedFingerprint": "fcfb3a26f4b9d9edce704ebb42cd21c794212d860ca3c21532df5baf5605c037",
+      "generatedValue": "Modern Industrialization — цифровые компоненты",
+      "originalAuthorPresent": false,
+      "originalAuthorValue": null
     },
     "reward_table.67D8094B10FAA687.title": {
       "englishFingerprint": "4df2f91ca896dfb82e751125a5d5765c61fb1abc391795cd06c20e84f013f5c6",
@@ -16290,6 +16397,13 @@
       "generatedValue": "Реакторы Mekanism: награды",
       "originalAuthorPresent": true,
       "originalAuthorValue": "Mekanism Reactors: Rewards"
+    },
+    "reward_table.74447919FD89521E.title": {
+      "englishFingerprint": "6f34e21754d8fb6c2fb0b0221acb03feb5856a43fa2d9ef8f74a3dea304dc772",
+      "generatedFingerprint": "07304650c96818b31b2ed422d36575bb8c4c2efa980db6e36a5eb4721b9fed0c",
+      "generatedValue": "Modern Industrialization — материалы турбоуровня",
+      "originalAuthorPresent": false,
+      "originalAuthorValue": null
     },
     "reward_table.75FE7CDF68581EDE.title": {
       "englishFingerprint": "ee4ee1d15c1d21592d2e91f8d528afef74330bd4ca49b953d2f230cf05cf4732",
@@ -18246,8 +18360,8 @@
     }
   },
   "flatPath": "config/ftbquests/quests/lang/ru_ru.snbt",
-  "flatSha256": "e75dfac616b4f32525ad1050d51223713ff05706a1809687f181a60db3cbe8ce",
-  "authorSourceFingerprint": "d93fa6054479ef250160612f698d4af9965ce66be0b763c35c682322b0dd1ab1",
+  "flatSha256": "5d3a91ec32705d1470c2e84786e94d0308d2a4148829fd9e76ecdd8f399c2e17",
+  "authorSourceFingerprint": "c94b02bcb3308a173327c1283376aa9b083c1f790209e39a9189767bb8614368",
   "inline": {
     "schemaVersion": 1,
     "entries": {
